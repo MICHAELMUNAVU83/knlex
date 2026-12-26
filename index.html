@@ -99,7 +99,7 @@
         "founder": {
           "@type": "Person",
           "name": "Kevin Kinuthia",
-          "jobTitle": "Founder",
+          "jobTitle": "Founder & Lead Counsel",
           "image": "https://knlex.com/assets/kevin-kinuthia.jpg",
           "alumniOf": [
             "University of South Wales",
@@ -109,7 +109,8 @@
           "memberOf": ["Law Society of Kenya", "East Africa Law Society"],
           "award": [
             "Top 50 Leading External Litigation Practitioners in Kenya, Nairobi Legal Awards 2026",
-            "Second Runner-Up, Manager/Partner of the Year, Nairobi Legal Awards 2026"
+            "Second Runner-Up, Manager/Partner of the Year, Nairobi Legal Awards 2026",
+            "Top 100 Litigation Lawyers in Kenya, The Lawyer Africa 2026"
           ]
         }
       }
@@ -451,6 +452,45 @@
         }
       }
     </style>
+
+    <style>
+      /* Nairobi hero: expansive landscape, editorial typography, clear contrast. */
+      .nairobi-hero { min-height: 940px; min-height: max(880px, 100svh); }
+      .hero-landscape { object-position: center 58%; }
+      .hero-shade { background: linear-gradient(90deg,rgba(19,18,31,.82),rgba(19,18,31,.38) 48%,rgba(19,18,31,.08) 80%),linear-gradient(180deg,rgba(19,18,31,.65),rgba(19,18,31,.12) 45%,rgba(19,18,31,.08) 65%,rgba(19,18,31,.86)); }
+      .hero-content { padding-top: clamp(64px,9vh,120px); padding-bottom: 220px; justify-content: flex-start; }
+      .hero-copy { gap: 28px; max-width: 1100px; }
+      .hero-eyebrow { display:flex;align-items:center;gap:14px;color:#f5e8d6;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase; }
+      .hero-eyebrow::before { content:"";width:36px;height:1px;background:#e2bd83;flex-shrink:0; }
+      .hero-title { font-size:clamp(58px,6.7vw,108px);line-height:1.02;letter-spacing:-.045em;font-weight:400;text-shadow:0 2px 24px #14121f33; }
+      .hero-perspective { color:#ead4af;font-style:italic; }
+      .hero-description { max-width:440px;font-size:17px;line-height:1.8; }
+      .hero-actions { margin-top:4px; }
+      .hero-location { position:absolute;right:80px;bottom:38px;display:flex;gap:14px;align-items:center;color:#fff;font-size:11px;letter-spacing:.16em;text-transform:uppercase; }
+      .hero-location-line { width:38px;height:1px;background:#e2bd83; }
+      .hero-location small { display:block;margin-top:7px;font-size:11px;letter-spacing:.03em;text-transform:none;color:#e5dfd5; }
+      .hero-credentials { background:rgba(20,18,31,.9); }
+      .hero-credentials dl { padding-top:24px;padding-bottom:24px; }
+      @media (max-width:1023px) { .hero-location { right:32px; } .hero-content { padding-bottom:180px; } }
+      @media (max-width:640px) {
+        .nairobi-hero { min-height:100svh; }
+        .hero-landscape { object-position:35% center; }
+        .hero-shade { background:linear-gradient(90deg,rgba(19,18,31,.78),rgba(19,18,31,.3)),linear-gradient(180deg,rgba(19,18,31,.65),transparent 55%,rgba(19,18,31,.85)); }
+        .hero-content { padding-top:64px;padding-bottom:155px; }
+        .hero-copy { gap:24px; }
+        .hero-title { font-size:clamp(42px,8.5vw,56px);line-height:1.08;letter-spacing:-.04em; }
+        .hero-eyebrow { font-size:9px;letter-spacing:.13em;gap:10px; }
+        .hero-eyebrow::before { width:20px; }
+        .hero-description { font-size:15px;max-width:330px; }
+        .hero-actions { gap:12px; }
+        .hero-location { left:20px;right:20px;bottom:28px;font-size:9px; }
+        .hero-credentials dl { gap:20px 12px; }
+        .hero-credentials dl > div { gap:10px; }
+        .hero-credentials dd { font-size:24px; }
+        .hero-credentials dt { font-size:11px; }
+        .hero-credentials dl > div > span { width:32px;height:32px; }
+      }
+    </style>
   </head>
 
   <body id="top" class="bg-white font-sans text-graphite antialiased">
@@ -642,37 +682,17 @@
 
     <!-- ============================ HERO + NAV ============================ -->
     <div
-      class="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-ink"
+      class="nairobi-hero relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-ink"
     >
-      <img
-        data-hero-bg
-        src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1600&q=80"
-        alt="Rows of leather-bound law books"
-        class="absolute inset-0 -z-20 h-full w-full object-cover"
-      />
-      <div
-        class="absolute inset-0 -z-10 bg-[linear-gradient(#1a143300_55%,#1a14338c_78%,#1a1433e6),linear-gradient(90deg,#1a1433f2,#1a1433e0_40%,#1a143366_62%,#1a143326)]"
-      ></div>
-      <!-- Flowing lines, echoing the KN Lex cover and logo -->
-      <svg
-        data-hero-lines
-        class="pointer-events-none absolute inset-x-0 bottom-24 -z-10 h-64 w-full opacity-40"
-        viewBox="0 0 1440 260"
-        preserveAspectRatio="none"
-        fill="none"
-        aria-hidden="true"
-      >
-        <g stroke="#fff" stroke-width="1">
-          <path d="M0 70C240 40 420 40 720 60s520 30 720-30" opacity=".9" />
-          <path d="M0 88C240 58 420 58 720 78s520 30 720-30" opacity=".8" />
-          <path d="M0 106C240 76 420 76 720 96s520 30 720-30" opacity=".7" />
-          <path d="M0 124C240 94 420 94 720 114s520 30 720-30" opacity=".6" />
-          <path d="M0 142C240 112 420 112 720 132s520 30 720-30" opacity=".5" />
-          <path d="M0 160C240 130 420 130 720 150s520 30 720-30" opacity=".4" />
-          <path d="M0 178C240 148 420 148 720 168s520 30 720-30" opacity=".3" />
-          <path d="M0 196C240 166 420 166 720 186s520 30 720-30" opacity=".2" />
-        </g>
-      </svg>
+      <picture>
+        <source media="(max-width: 640px)" srcset="assets/nairobi/giraffe-skyline-960.jpg 960w, assets/nairobi/giraffe-skyline-1920.jpg 1920w" sizes="100vw" />
+        <img data-hero-bg fetchpriority="high" width="3840" height="2560"
+          src="assets/nairobi/giraffe-herd-1600.jpg"
+          srcset="assets/nairobi/giraffe-herd-800.jpg 800w, assets/nairobi/giraffe-herd-1600.jpg 1600w, assets/nairobi/giraffe-herd-high-res.jpg 3840w"
+          sizes="100vw" alt="Giraffes in Nairobi National Park, with the city skyline on the horizon"
+          class="hero-landscape absolute inset-0 -z-20 h-full w-full object-cover" />
+      </picture>
+      <div class="hero-shade absolute inset-0 -z-10" aria-hidden="true"></div>
 
       <div class="nav-backdrop" aria-hidden="true"></div>
       <header data-load="nav" class="container-site relative z-30 pt-5">
@@ -726,8 +746,8 @@
                   >
                     <div class="flex flex-col gap-3 rounded-md bg-cream p-3">
                       <img
-                        src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80"
-                        alt="Container ship berthed beneath port cranes"
+                        src="assets/nairobi/architecture.jpg"
+                        alt="Looking up between Nairobi city buildings"
                         loading="lazy"
                         class="aspect-[16/9] w-full rounded object-cover"
                       />
@@ -947,33 +967,32 @@
       </header>
 
       <section
-        class="container-site flex flex-1 flex-col justify-center py-16 lg:py-24"
+        class="hero-content container-site relative flex flex-1 flex-col"
       >
-        <div class="flex max-w-3xl flex-col items-start gap-6">
-          <span data-load="badge" class="badge"
-            >Boutique law firm · Nairobi, Kenya</span
+        <div class="hero-copy flex flex-col items-start">
+          <span data-load="badge" class="hero-eyebrow"
+            >Rooted in Nairobi. Focused beyond borders.</span
           >
           <h1
-            class="font-display text-5xl font-light leading-[1.05] tracking-[-0.01em] text-white sm:text-6xl lg:text-[4.75rem]"
+            class="hero-title font-display text-white"
           >
             <span data-load="l1" class="block">Specialist Expertise</span
             ><span
               data-load="l2"
-              class="kn-shimmer block bg-kn-text bg-clip-text pb-1 text-transparent"
+              class="hero-perspective block"
               >Broader Perspective</span
             >
           </h1>
           <p
             data-load="text"
-            class="max-w-xl text-lg leading-relaxed text-white/90"
+            class="hero-description text-white/90"
           >
-            We represent and advise businesses, investors, institutions and
-            individuals in complex legal and commercial matters, in Kenya and
-            across borders.
+            Clear strategy. Resolute advocacy. A boutique Nairobi law firm
+            advising on complex legal and commercial matters in Kenya and across borders.
           </p>
-          <div data-load="media" class="mt-2 flex flex-wrap gap-3">
-            <a href="#contact" class="btn"
-              >Let’s talk<span class="btn-arrow"
+          <div data-load="media" class="hero-actions flex flex-wrap gap-3">
+            <a href="#contact" class="btn btn-light"
+              >Discuss your matter<span class="btn-arrow"
                 ><svg class="h-5 w-5" aria-hidden="true">
                   <use href="#arrow-ne" /></svg></span
             ></a>
@@ -984,11 +1003,15 @@
             ></a>
           </div>
         </div>
+        <div class="hero-location" aria-label="Photograph location">
+          <span class="hero-location-line" aria-hidden="true"></span>
+          <span>Nairobi National Park<small>A different perspective. A wider horizon.</small></span>
+        </div>
       </section>
 
       <div
         data-load="band"
-        class="relative border-t border-white/15 bg-ink/50 backdrop-blur-sm"
+        class="hero-credentials relative border-t border-white/15"
       >
         <div class="absolute inset-x-0 top-0 h-0.5 bg-kn opacity-80"></div>
         <dl
@@ -1067,10 +1090,10 @@
             ></span>
             <div>
               <dd class="font-display text-3xl font-normal text-white">
-                Kenya+
+                USD 4.65M
               </dd>
               <dt class="text-sm text-mist">
-                Domestic &amp; cross-border matters
+                Claim dismissed for logistics clients
               </dt>
             </div>
           </div>
@@ -1156,9 +1179,11 @@
               Careful analysis.<br />Strategic advocacy.
             </h2>
             <p class="lead !text-mist">
-              Our founder, Kevin Kinuthia, was named among the Top 50 Leading
-              External Litigation Practitioners in Kenya and Second Runner-Up,
-              Manager/Partner of the Year, at the Nairobi Legal Awards 2026.
+              In 2026 our founder, Kevin Kinuthia, was named among the Top 50
+              Leading External Litigation Practitioners in Kenya and Second
+              Runner-Up, Manager/Partner of the Year, at the Nairobi Legal
+              Awards, and listed among the Top 100 Litigation Lawyers in Kenya
+              by The Lawyer Africa.
             </p>
 
             <div
@@ -1256,14 +1281,14 @@
                     <span class="text-xs text-brand-light">★</span
                     ><span
                       class="mt-1 font-display text-xl font-semibold text-white"
-                      >LSK</span
+                      >Top 100</span
                     ><span
                       class="mt-1 max-w-[4.25rem] text-[0.55rem] uppercase leading-tight tracking-wider text-mist"
-                      >Member</span
+                      >Litigation lawyers</span
                     >
                   </div>
                 </div>
-                <div class="text-sm text-mist">Law Society of Kenya</div>
+                <div class="text-sm text-mist">The Lawyer Africa 2026</div>
               </div>
               <div
                 class="flex flex-col items-center gap-3 bg-ink px-3 py-6 text-center"
@@ -1289,14 +1314,14 @@
                     <span class="text-xs text-brand-light">★</span
                     ><span
                       class="mt-1 font-display text-xl font-semibold text-white"
-                      >EALS</span
+                      >Chambers</span
                     ><span
                       class="mt-1 max-w-[4.25rem] text-[0.55rem] uppercase leading-tight tracking-wider text-mist"
-                      >Member</span
+                      >Featured author</span
                     >
                   </div>
                 </div>
-                <div class="text-sm text-mist">East Africa Law Society</div>
+                <div class="text-sm text-mist">Global Practice Guides</div>
               </div>
             </div>
           </div>
@@ -1311,12 +1336,14 @@
           >
             <div class="flex max-w-2xl flex-col gap-5">
               <span class="badge">About us</span>
-              <h2 class="h2">The legal issue, and the bigger picture.</h2>
+              <h2 class="h2">
+                A boutique firm for matters where the stakes are high.
+              </h2>
             </div>
             <p class="lead">
-              We consider not only the legal issues at hand but also their wider
-              commercial and reputational implications, helping clients resolve
-              disputes, manage risk and protect their interests.
+              We look beyond the legal question to its commercial and
+              reputational consequences, so clients can resolve disputes, manage
+              risk and protect what matters to them.
             </p>
           </div>
 
@@ -1353,7 +1380,7 @@
                       class="grid h-6 w-6 place-items-center rounded-full bg-white text-xs text-brand"
                       aria-hidden="true"
                       >✓</span
-                    >Direct engagement
+                    >Founder-led, start to finish
                   </li>
                   <li class="flex items-center gap-3">
                     <span
@@ -1376,8 +1403,8 @@
             <div class="relative min-h-[22rem] overflow-hidden rounded-xl">
               <img
                 data-parallax
-                src="https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=1080&q=80"
-                alt="Container ship under way at sea"
+                src="assets/nairobi/city-treetops.jpg"
+                alt="Nairobi skyline above the city treetops"
                 loading="lazy"
                 class="absolute inset-0 h-full w-full object-cover"
               />
@@ -1402,8 +1429,8 @@
                 <p
                   class="font-display text-2xl font-normal italic leading-snug text-brand"
                 >
-                  “Careful legal analysis, strategic advocacy and an
-                  understanding of clients’ commercial realities.”
+                  “Understand the objective first. Test the legal position
+                  candidly. Then choose the forum and strategy that serve it.”
                 </p>
                 <span
                   class="w-fit rounded-full bg-cream px-3 py-1.5 text-sm text-graphite"
@@ -1471,8 +1498,8 @@
             class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1080&q=80"
-              alt=""
+              src="assets/nairobi/garden-tower.jpg"
+              alt="Nairobi tower framed by palms and gardens"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
             />
@@ -1512,8 +1539,8 @@
             class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1080&q=80"
-              alt=""
+              src="assets/nairobi/zebras-skyline.jpg"
+              alt="Zebras in Nairobi National Park with the city skyline beyond"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
             />
@@ -1553,8 +1580,8 @@
             class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1489493887464-892be6d1daae?auto=format&fit=crop&w=1080&q=80"
-              alt=""
+              src="assets/nairobi/giraffe-park.jpg"
+              alt="Giraffe in Nairobi National Park against the Nairobi skyline"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
             />
@@ -1594,8 +1621,8 @@
             class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=1080&q=80"
-              alt=""
+              src="assets/nairobi/westlands-palms-1600.jpg"
+              alt="Westlands skyline with a palm tree and the expressway"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
             />
@@ -1635,8 +1662,8 @@
             class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1080&q=80"
-              alt=""
+              src="assets/nairobi/clock-tower-1600.jpg"
+              alt="Historic stone clock tower in Nairobi"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
             />
@@ -1676,8 +1703,8 @@
             class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1080&q=80"
-              alt=""
+              src="assets/nairobi/skyline-sunset.jpg"
+              alt="Nairobi skyline in warm evening light"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
             />
@@ -1736,11 +1763,11 @@
             class="flex flex-col items-start gap-6 lg:sticky lg:top-10 lg:self-start"
           >
             <span class="badge">How we work</span>
-            <h2 class="h2">When disputes threaten your interests.</h2>
+            <h2 class="h2">How we handle a matter.</h2>
             <p class="lead">
-              We help you assess your position, choose the right forum and
-              pursue a practical resolution through negotiation, mediation,
-              arbitration or litigation.
+              Four disciplined stages, from first assessment to final outcome.
+              The same senior counsel throughout, and regular reporting so you
+              always know where things stand.
             </p>
             <a href="#contact" class="btn"
               >Discuss your situation<span class="btn-arrow"
@@ -1754,8 +1781,8 @@
               class="zoom-host grid overflow-hidden rounded-xl border border-line bg-white md:grid-cols-2"
             >
               <img
-                src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1080&q=80"
-                alt="Client briefing session around a table"
+                src="assets/nairobi/architecture.jpg"
+                alt="Looking up between Nairobi city buildings"
                 loading="lazy"
                 class="aspect-[16/10] h-full w-full object-cover"
               />
@@ -1767,11 +1794,12 @@
                   ><span class="text-sm text-stone">First conversation</span>
                 </div>
                 <h3 class="font-display text-3xl font-normal text-brand">
-                  Assess your position
+                  Assess
                 </h3>
                 <p class="max-w-[25rem] text-stone">
-                  We review the facts, the documents and the commercial context
-                  to give you a clear view of your rights, risks and options.
+                  The facts, the documents, limitation, jurisdiction and
+                  exposure, all measured against what you actually need to
+                  achieve.
                 </p>
               </div>
             </li>
@@ -1780,8 +1808,8 @@
               class="zoom-host grid overflow-hidden rounded-xl border border-line bg-white md:grid-cols-2"
             >
               <img
-                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1080&q=80"
-                alt="Lawyer reviewing documents and taking notes"
+                src="assets/nairobi/city-treetops.jpg"
+                alt="Nairobi skyline above the city treetops"
                 loading="lazy"
                 class="aspect-[16/10] h-full w-full object-cover"
               />
@@ -1793,12 +1821,11 @@
                   ><span class="text-sm text-stone">Strategy</span>
                 </div>
                 <h3 class="font-display text-3xl font-normal text-brand">
-                  Choose the right forum
+                  Strategise
                 </h3>
                 <p class="max-w-[25rem] text-stone">
-                  Negotiation, mediation, arbitration or litigation: we
-                  recommend the route that best protects your commercial and
-                  reputational interests.
+                  Your options, the right forum, any interim protection you need,
+                  and a candid view of likely costs and risks before you commit.
                 </p>
               </div>
             </li>
@@ -1807,8 +1834,8 @@
               class="zoom-host grid overflow-hidden rounded-xl border border-line bg-white md:grid-cols-2"
             >
               <img
-                src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1080&q=80"
-                alt="Two people shaking hands on an agreement"
+                src="assets/nairobi/city-towers-1600.jpg"
+                alt="Nairobi city centre with modern towers and mosque minarets"
                 loading="lazy"
                 class="aspect-[16/10] h-full w-full object-cover"
               />
@@ -1817,14 +1844,14 @@
                   <span
                     class="rounded-full bg-brand px-3 py-1 text-sm font-semibold text-white"
                     >Step 03</span
-                  ><span class="text-sm text-stone">Resolution</span>
+                  ><span class="text-sm text-stone">Execution</span>
                 </div>
                 <h3 class="font-display text-3xl font-normal text-brand">
-                  Negotiate and mediate
+                  Act
                 </h3>
                 <p class="max-w-[25rem] text-stone">
-                  Where a negotiated outcome serves you best, we pursue it
-                  firmly and practically, on terms that stand up commercially.
+                  Negotiation, mediation, arbitration or litigation, pursued
+                  firmly, with regular reporting at every stage.
                 </p>
               </div>
             </li>
@@ -1833,8 +1860,8 @@
               class="zoom-host grid overflow-hidden rounded-xl border border-line bg-white md:grid-cols-2"
             >
               <img
-                src="https://images.unsplash.com/photo-1453945619913-79ec89a82c51?auto=format&fit=crop&w=1080&q=80"
-                alt="Columned court building under a blue sky"
+                src="assets/nairobi/giraffe-herd-1600.jpg"
+                alt="Three giraffes in Nairobi National Park against the city skyline"
                 loading="lazy"
                 class="aspect-[16/10] h-full w-full object-cover"
               />
@@ -1843,15 +1870,14 @@
                   <span
                     class="rounded-full bg-brand px-3 py-1 text-sm font-semibold text-white"
                     >Step 04</span
-                  ><span class="text-sm text-stone">When required</span>
+                  ><span class="text-sm text-stone">Outcome</span>
                 </div>
                 <h3 class="font-display text-3xl font-normal text-brand">
-                  Arbitrate or litigate
+                  Conclude
                 </h3>
                 <p class="max-w-[25rem] text-stone">
-                  Where a dispute must be decided, we represent you in domestic
-                  and international arbitration and before the courts, through
-                  to enforcement.
+                  Settlement, enforcement or appeal, followed by practical steps
+                  to stop the same problem coming back.
                 </p>
               </div>
             </li>
@@ -1905,8 +1931,8 @@
               aria-label="Practice 1 of 3"
             >
               <img
-                src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?auto=format&fit=crop&w=1080&q=80"
-                alt="Classical columns of a court building"
+                src="assets/nairobi/park-panorama-1600.jpg"
+                alt="Nairobi skyline beyond the green landscape of Nairobi National Park"
                 loading="lazy"
                 class="aspect-[4/3] w-full rounded-xl object-cover lg:aspect-auto lg:h-full"
               />
@@ -1959,8 +1985,8 @@
               aria-label="Practice 2 of 3"
             >
               <img
-                src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1080&q=80"
-                alt="Container ship at port beneath gantry cranes"
+                src="assets/nairobi/clock-tower-1600.jpg"
+                alt="Historic stone clock tower in Nairobi"
                 loading="lazy"
                 class="aspect-[4/3] w-full rounded-xl object-cover lg:aspect-auto lg:h-full"
               />
@@ -2013,8 +2039,8 @@
               aria-label="Practice 3 of 3"
             >
               <img
-                src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1080&q=80"
-                alt="Aerial view of a busy container terminal"
+                src="assets/nairobi/upper-hill-1600.jpg"
+                alt="Modern architecture in Upper Hill, Nairobi"
                 loading="lazy"
                 class="aspect-[4/3] w-full rounded-xl object-cover lg:aspect-auto lg:h-full"
               />
@@ -2082,6 +2108,133 @@
         </div>
       </section>
 
+      <!-- ============================ NOTABLE CASELOAD ============================ -->
+      <section id="caseload" class="bg-white py-20 lg:py-32">
+        <div class="container-site">
+          <div
+            class="mb-12 flex flex-col justify-between gap-6 lg:mb-16 lg:flex-row lg:items-end"
+          >
+            <div class="flex max-w-2xl flex-col gap-5">
+              <span class="badge">Notable caseload</span>
+              <h2 class="h2">The work speaks first.</h2>
+            </div>
+            <p class="lead">
+              A selection of matters our founder has led: high-value,
+              cross-border and often decided on a single, decisive point.
+            </p>
+          </div>
+
+          <div
+            data-stagger
+            class="grid gap-px overflow-hidden rounded-xl border border-line bg-line md:grid-cols-2 lg:grid-cols-3"
+          >
+            <article class="flex flex-col gap-4 bg-white p-8">
+              <span
+                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                >Commercial · International contracts</span
+              >
+              <p class="font-display text-4xl font-light text-brand">
+                USD 4.65M
+              </p>
+              <h3 class="font-display text-xl text-ink">Claim dismissed</h3>
+              <p class="text-graphite">
+                A special damages claim over a multimodal mining equipment
+                transaction, dismissed on a preliminary point of law for two
+                leading East African logistics companies.
+              </p>
+            </article>
+            <article class="flex flex-col gap-4 bg-white p-8">
+              <span
+                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                >Land · Class action</span
+              >
+              <p class="font-display text-4xl font-light text-brand">
+                800+ acres
+              </p>
+              <h3 class="font-display text-xl text-ink">Title protected</h3>
+              <p class="text-graphite">
+                A corporate client’s registered interests successfully defended
+                against claims founded on ancestral domain, intergenerational
+                trust and historical injustice.
+              </p>
+            </article>
+            <article class="flex flex-col gap-4 bg-white p-8">
+              <span
+                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                >Admiralty · Salvage</span
+              >
+              <p class="font-display text-4xl font-light text-brand">
+                Salvage
+              </p>
+              <h3 class="font-display text-xl text-ink">
+                Indemnity claim struck out
+              </h3>
+              <p class="text-graphite">
+                A co-defendant’s indemnity claim in a multi-million-dollar
+                salvage dispute, struck out by applying principles of English
+                admiralty law.
+              </p>
+            </article>
+            <article class="flex flex-col gap-4 bg-white p-8">
+              <span
+                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                >Shipping · Cyber fraud</span
+              >
+              <p class="font-display text-4xl font-light text-brand">
+                Cargo
+              </p>
+              <h3 class="font-display text-xl text-ink">
+                Recovery, on an expedited route
+              </h3>
+              <p class="text-graphite">
+                Acted for three foreign chemicals companies to recover cargo
+                lost to cyber fraud, securing approval to proceed by case stated
+                and saving significant demurrage and port storage costs.
+              </p>
+            </article>
+            <article class="flex flex-col gap-4 bg-white p-8">
+              <span
+                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                >Land · Compulsory acquisition</span
+              >
+              <p class="font-display text-4xl font-light text-brand">
+                Highway land
+              </p>
+              <h3 class="font-display text-xl text-ink">
+                Road reserve claims challenged
+              </h3>
+              <p class="text-graphite">
+                Acted for high-profile clients against KeNHA and the National
+                Land Commission over Nairobi–Mombasa Highway properties,
+                successfully challenging road reserve claims with historical survey plans.
+              </p>
+            </article>
+            <article class="flex flex-col gap-4 bg-white p-8">
+              <span
+                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                >Employment · Class action</span
+              >
+              <p class="font-display text-4xl font-light text-brand">
+                USD 338,000+
+              </p>
+              <h3 class="font-display text-xl text-ink">
+                Class action defended
+              </h3>
+              <p class="text-graphite">
+                Unfair termination claims against a packaging company, turning on
+                a labour outsourcing agreement and the ban on single-use
+                plastics.
+              </p>
+            </article>
+          </div>
+
+          <p class="mt-6 text-sm text-stone">
+            Matters handled by our founder. Client details are withheld for
+            confidentiality. Past results do not guarantee a similar outcome.
+          </p>
+        </div>
+      </section>
+
       <!-- ============================ WHO WE ACT FOR (scroll-snap row) ============================ -->
       <section id="clients" class="bg-cream py-20 lg:py-32">
         <div
@@ -2106,8 +2259,8 @@
             class="zoom-host relative flex h-[28rem] w-[80vw] shrink-0 snap-start flex-col justify-end overflow-hidden rounded-xl p-7 text-white sm:w-[24rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
-              alt=""
+              src="assets/nairobi/garden-tower.jpg"
+              alt="Nairobi tower framed by palms and gardens"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover"
             />
@@ -2127,8 +2280,8 @@
             class="zoom-host relative flex h-[28rem] w-[80vw] shrink-0 snap-start flex-col justify-end overflow-hidden rounded-xl p-7 text-white sm:w-[24rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80"
-              alt=""
+              src="assets/nairobi/westlands-palms-1600.jpg"
+              alt="Westlands skyline with a palm tree and the expressway"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover"
             />
@@ -2148,8 +2301,8 @@
             class="zoom-host relative flex h-[28rem] w-[80vw] shrink-0 snap-start flex-col justify-end overflow-hidden rounded-xl p-7 text-white sm:w-[24rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?auto=format&fit=crop&w=800&q=80"
-              alt=""
+              src="assets/nairobi/giraffe-park.jpg"
+              alt="Giraffe in Nairobi National Park against the Nairobi skyline"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover"
             />
@@ -2171,8 +2324,8 @@
             class="zoom-host relative flex h-[28rem] w-[80vw] shrink-0 snap-start flex-col justify-end overflow-hidden rounded-xl p-7 text-white sm:w-[24rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80"
-              alt=""
+              src="assets/nairobi/zebras-skyline.jpg"
+              alt="Zebras in Nairobi National Park with the city skyline beyond"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover"
             />
@@ -2194,8 +2347,8 @@
             class="zoom-host relative flex h-[28rem] w-[80vw] shrink-0 snap-start flex-col justify-end overflow-hidden rounded-xl p-7 text-white sm:w-[24rem]"
           >
             <img
-              src="https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=800&q=80"
-              alt=""
+              src="assets/nairobi/city-treetops.jpg"
+              alt="Nairobi skyline above the city treetops"
               loading="lazy"
               class="absolute inset-0 h-full w-full object-cover"
             />
@@ -2220,8 +2373,8 @@
       <section class="relative isolate overflow-hidden bg-ink py-20 lg:py-32">
         <img
           data-parallax
-          src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1400&q=80"
-          alt=""
+          src="assets/nairobi/skyline-sunset.jpg"
+          alt="Nairobi skyline in warm evening light"
           loading="lazy"
           class="absolute inset-0 -z-20 h-full w-full object-cover"
         />
@@ -2236,7 +2389,8 @@
             <span class="font-display text-brand-light">01</span>
             <h3 class="font-display text-2xl text-white">Specialist focus</h3>
             <p class="text-mist">
-              Three connected practice areas, one coherent strategy.
+              A cargo dispute can raise admiralty, insurance, contract and trade
+              questions at once. We treat them as one problem.
             </p>
           </div>
           <div
@@ -2244,11 +2398,11 @@
           >
             <span class="badge">Why KN Lex</span>
             <h2 class="h2 !text-white">
-              Practical outcomes that stand up commercially.
+              Focused counsel.<br />Senior attention.
             </h2>
             <p class="max-w-sm text-lg text-mist">
-              We help clients resolve disputes, manage risk and protect their
-              interests.
+              Clear, rigorous and commercially grounded counsel when important
+              interests are at risk.
             </p>
             <a href="#founder" class="btn"
               >Meet our founder<span class="btn-arrow"
@@ -2260,10 +2414,10 @@
             class="flex flex-col gap-3 rounded-lg border-t-2 border-brand bg-white/5 p-8 backdrop-blur lg:col-start-3 lg:row-start-1"
           >
             <span class="font-display text-brand-light">02</span>
-            <h3 class="font-display text-2xl text-white">Direct engagement</h3>
+            <h3 class="font-display text-2xl text-white">Founder-led</h3>
             <p class="text-mist">
-              Personalised attention, with advice tailored to each client’s
-              objectives.
+              You deal directly with counsel who knows the file, from first
+              assessment to hearing and enforcement.
             </p>
           </div>
           <div
@@ -2272,17 +2426,20 @@
             <span class="font-display text-brand-light">03</span>
             <h3 class="font-display text-2xl text-white">Commercially sound</h3>
             <p class="text-mist">
-              Practical, effective outcomes that stand up commercially.
+              Advice that weighs cost, time, cash flow, relationships and
+              reputation alongside legal merit.
             </p>
           </div>
           <div
             class="flex flex-col gap-3 rounded-lg border-t-2 border-brand bg-white/5 p-8 backdrop-blur lg:col-start-3 lg:row-start-2"
           >
             <span class="font-display text-brand-light">04</span>
-            <h3 class="font-display text-2xl text-white">Across borders</h3>
+            <h3 class="font-display text-2xl text-white">
+              Cross-border perspective
+            </h3>
             <p class="text-mist">
-              Complex legal and commercial matters, in Kenya and
-              internationally.
+              Experience with foreign clients, English admiralty principles and
+              international economic law.
             </p>
           </div>
         </div>
@@ -2345,8 +2502,8 @@
               <div class="grid gap-6 px-6 pb-6 lg:grid-cols-2">
                 <div class="relative">
                   <img
-                    src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1080&q=80"
-                    alt="Statue of Lady Justice holding scales"
+                    src="assets/nairobi/upper-hill-1600.jpg"
+                    alt="Modern architecture in Upper Hill, Nairobi"
                     loading="lazy"
                     class="aspect-[16/10] w-full rounded-lg object-cover"
                   />
@@ -2471,8 +2628,8 @@
               <div class="grid gap-6 px-6 pb-6 lg:grid-cols-2">
                 <div class="relative">
                   <img
-                    src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1080&q=80"
-                    alt="Two professionals in a workplace meeting"
+                    src="assets/nairobi/giraffe-herd-1600.jpg"
+                    alt="Three giraffes in Nairobi National Park against the city skyline"
                     loading="lazy"
                     class="aspect-[16/10] w-full rounded-lg object-cover"
                   />
@@ -2592,8 +2749,8 @@
               <div class="grid gap-6 px-6 pb-6 lg:grid-cols-2">
                 <div class="relative">
                   <img
-                    src="https://images.unsplash.com/photo-1489493887464-892be6d1daae?auto=format&fit=crop&w=1080&q=80"
-                    alt="Acacia trees across open land at sunset"
+                    src="assets/nairobi/park-panorama-1600.jpg"
+                    alt="Nairobi skyline beyond the green landscape of Nairobi National Park"
                     loading="lazy"
                     class="aspect-[16/10] w-full rounded-lg object-cover"
                   />
@@ -2712,8 +2869,8 @@
               <div class="grid gap-6 px-6 pb-6 lg:grid-cols-2">
                 <div class="relative">
                   <img
-                    src="https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=1080&q=80"
-                    alt="Container ship under way at sea"
+                    src="assets/nairobi/westlands-palms-1600.jpg"
+                    alt="Westlands skyline with a palm tree and the expressway"
                     loading="lazy"
                     class="aspect-[16/10] w-full rounded-lg object-cover"
                   />
@@ -2839,8 +2996,8 @@
               <div class="grid gap-6 px-6 pb-6 lg:grid-cols-2">
                 <div class="relative">
                   <img
-                    src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1080&q=80"
-                    alt="Aerial view of a container terminal"
+                    src="assets/nairobi/skyline-sunset.jpg"
+                    alt="Nairobi skyline in warm evening light"
                     loading="lazy"
                     class="aspect-[16/10] w-full rounded-lg object-cover"
                   />
@@ -2865,7 +3022,10 @@
                     <p class="text-graphite">
                       We help businesses and investors manage cross-border legal
                       risks, protect investments, comply with trade requirements
-                      and resolve international commercial disputes.
+                      and resolve international commercial disputes. The
+                      practice is grounded in international economic law, which
+                      our founder has taught, written on and shaped at policy
+                      level.
                     </p>
                     <div class="grid gap-4 text-sm sm:grid-cols-3">
                       <div>
@@ -2994,7 +3154,7 @@
                 <p
                   class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
                 >
-                  Founder
+                  Founder &amp; Lead Counsel
                 </p>
                 <div class="mt-3 flex flex-wrap gap-1.5 text-xs">
                   <span class="rounded-full bg-white/10 px-2.5 py-1"
@@ -3013,20 +3173,24 @@
                 class="flex flex-col gap-4 text-lg leading-relaxed text-graphite"
               >
                 <p>
-                  Kevin has over a decade of legal experience across commercial
-                  litigation and arbitration, admiralty and maritime law,
-                  employment and labour disputes, land and property litigation,
-                  and international trade and investment law. His practice is
-                  distinguished by a focus on complex commercial disputes
-                  involving substantial financial interests and cross-border
-                  dimensions.
+                  Kevin is an Advocate of the High Court of Kenya with over a
+                  decade of experience across commercial litigation and
+                  arbitration, admiralty and maritime law, employment and labour
+                  disputes, land and property litigation, and international trade
+                  and investment law.
                 </p>
                 <p>
-                  Beyond legal practice, Kevin has served as Adjunct Faculty at
-                  Mount Kenya University, where he taught International Economic
-                  Law, and has spoken at professional forums and written on
-                  international trade, investment, and regional economic
-                  integration.
+                  His practice centres on complex commercial disputes with
+                  substantial financial interests and cross-border dimensions.
+                  When you instruct KN Lex, he is the counsel who reads the file,
+                  shapes the strategy and stands up in the hearing.
+                </p>
+                <p>
+                  He has taught International Economic Law as Adjunct Faculty at
+                  Mount Kenya University, and served on the Visa Mobility and
+                  Trade Facilitation Committee of the Bridge Africa Initiative, a
+                  pan-African think tank working with Mohammed VI Polytechnic
+                  University (UM6P) in Morocco.
                 </p>
               </div>
               <div
@@ -3044,11 +3208,21 @@
                 </div>
                 <div>
                   <h4 class="font-display text-xl text-brand">
-                    Professional Membership
+                    Membership &amp; Service
                   </h4>
                   <ul class="mt-3 space-y-2 text-graphite">
                     <li>Law Society of Kenya</li>
                     <li>East Africa Law Society</li>
+                    <li>
+                      Mombasa Law Society, Admiralty &amp; Maritime Committee
+                      (current)
+                    </li>
+                    <li>
+                      LSK Alternative Dispute Resolution Committee (2024–2026)
+                    </li>
+                    <li>
+                      LSK ICT &amp; Intellectual Property Committee (2022–2024)
+                    </li>
                   </ul>
                 </div>
               </div>
@@ -3068,6 +3242,12 @@
                       Second Runner-Up, Manager/Partner of the Year
                     </p>
                     <p class="text-sm text-brand">Nairobi Legal Awards, 2026</p>
+                  </div>
+                  <div class="border-l-[3px] border-brand pl-4">
+                    <p class="font-semibold text-ink">
+                      Top 100 Litigation Lawyers in Kenya
+                    </p>
+                    <p class="text-sm text-brand">The Lawyer Africa, 2026</p>
                   </div>
                 </div>
               </div>
@@ -3099,8 +3279,8 @@
               class="zoom-host relative flex min-h-[26rem] flex-col justify-end overflow-hidden rounded-2xl p-4 text-white lg:min-h-full"
             >
               <img
-                src="https://images.unsplash.com/photo-1479142506502-19b3a3b7ff33?auto=format&fit=crop&w=1080&q=80"
-                alt=""
+                src="assets/nairobi/architecture.jpg"
+                alt="Looking up between Nairobi city buildings"
                 loading="lazy"
                 class="absolute inset-0 h-full w-full object-cover"
               />
@@ -3121,8 +3301,8 @@
                 class="zoom-host grid overflow-hidden rounded-2xl border border-line bg-cream sm:grid-cols-[14rem_1fr]"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=800&q=80"
-                  alt=""
+                  src="assets/nairobi/upper-hill-1600.jpg"
+                  alt="Modern architecture in Upper Hill, Nairobi"
                   loading="lazy"
                   class="aspect-[16/10] h-full w-full object-cover sm:aspect-auto"
                 />
@@ -3144,19 +3324,22 @@
                 class="zoom-host grid overflow-hidden rounded-2xl border border-line bg-cream sm:grid-cols-[14rem_1fr]"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80"
-                  alt=""
+                  src="assets/nairobi/clock-tower-1600.jpg"
+                  alt="Historic stone clock tower in Nairobi"
                   loading="lazy"
                   class="aspect-[16/10] h-full w-full object-cover sm:aspect-auto"
                 />
                 <div class="flex flex-col justify-between gap-6 p-6">
                   <div class="flex items-center gap-3">
                     <span class="badge">Speaking</span
-                    ><span class="text-sm text-stone">Professional forums</span>
+                    ><span class="text-sm text-stone"
+                      >International arbitration events</span
+                    >
                   </div>
                   <h3 class="font-display text-xl leading-snug text-ink">
-                    Speaker at professional forums on international trade and
-                    investment.
+                    Speaker on trade, regional integration and investment
+                    protection under the African Continental Free Trade Area
+                    (AfCFTA).
                   </h3>
                 </div>
               </article>
@@ -3164,8 +3347,8 @@
                 class="zoom-host grid overflow-hidden rounded-2xl border border-line bg-cream sm:grid-cols-[14rem_1fr]"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80"
-                  alt=""
+                  src="assets/nairobi/city-treetops.jpg"
+                  alt="Nairobi skyline above the city treetops"
                   loading="lazy"
                   class="aspect-[16/10] h-full w-full object-cover sm:aspect-auto"
                 />
@@ -3173,12 +3356,13 @@
                   <div class="flex items-center gap-3">
                     <span class="badge">Writing</span
                     ><span class="text-sm text-stone"
-                      >Published commentary</span
+                      >Chambers · Africa Legal</span
                     >
                   </div>
                   <h3 class="font-display text-xl leading-snug text-ink">
-                    Writing on international trade, investment and regional
-                    economic integration.
+                    Legal insight on disputes, admiralty, and trade and
+                    investment, featured in the Chambers Global Practice Guides
+                    and Africa Legal.
                   </h3>
                 </div>
               </article>
@@ -3349,6 +3533,29 @@
               <summary
                 class="flex cursor-pointer list-none items-center justify-between gap-4 px-7 py-6 font-display text-xl font-medium text-ink group-open:text-white [&::-webkit-details-marker]:hidden"
               >
+                Who will actually handle my matter?<span
+                  class="relative grid h-9 w-9 shrink-0 place-items-center rounded-full bg-cream group-open:bg-brand"
+                  ><span
+                    class="absolute h-0.5 w-3.5 rounded bg-brand group-open:bg-white"
+                  ></span
+                  ><span
+                    class="absolute h-3.5 w-0.5 rounded bg-brand transition group-open:scale-0"
+                  ></span
+                ></span>
+              </summary>
+              <p class="px-7 pb-7 text-mist">
+                Our founder, Kevin Kinuthia. KN Lex is founder-led: you deal
+                directly with counsel who knows the file, from the first
+                assessment through to hearing and enforcement.
+              </p>
+            </details>
+            <details
+              name="faq"
+              class="group rounded-xl border border-line bg-white open:bg-ink"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 px-7 py-6 font-display text-xl font-medium text-ink group-open:text-white [&::-webkit-details-marker]:hidden"
+              >
                 How do I get started?<span
                   class="relative grid h-9 w-9 shrink-0 place-items-center rounded-full bg-cream group-open:bg-brand"
                   ><span
@@ -3382,64 +3589,64 @@
             class="flex w-max animate-marquee gap-4 motion-reduce:animate-none"
           >
             <img
-              src="https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/westlands-palms-1600.jpg"
+              alt="Westlands skyline with a palm tree and the expressway"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/city-towers-1600.jpg"
+              alt="Nairobi city centre with modern towers and mosque minarets"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/skyline-sunset.jpg"
+              alt="Nairobi skyline in warm evening light"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/architecture.jpg"
+              alt="Looking up between Nairobi city buildings"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/city-treetops.jpg"
+              alt="Nairobi skyline above the city treetops"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/giraffe-park.jpg"
+              alt="Giraffe in Nairobi National Park against the Nairobi skyline"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             />
             <img
-              src="https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/westlands-palms-1600.jpg"
+              alt="Westlands skyline with a palm tree and the expressway"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/garden-tower.jpg"
+              alt="Nairobi tower framed by palms and gardens"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/upper-hill-1600.jpg"
+              alt="Modern architecture in Upper Hill, Nairobi"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/clock-tower-1600.jpg"
+              alt="Historic stone clock tower in Nairobi"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/city-treetops.jpg"
+              alt="Nairobi skyline above the city treetops"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/park-panorama-1600.jpg"
+              alt="Nairobi skyline beyond the green landscape of Nairobi National Park"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             />
@@ -3448,64 +3655,64 @@
             class="flex w-max animate-marquee-rev gap-4 motion-reduce:animate-none"
           >
             <img
-              src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/skyline-sunset.jpg"
+              alt="Nairobi skyline in warm evening light"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1453945619913-79ec89a82c51?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/zebras-skyline.jpg"
+              alt="Zebras in Nairobi National Park with the city skyline beyond"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1489493887464-892be6d1daae?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/giraffe-park.jpg"
+              alt="Giraffe in Nairobi National Park against the Nairobi skyline"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1575505586569-646b2ca898fc?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/city-towers-1600.jpg"
+              alt="Nairobi city centre with modern towers and mosque minarets"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/westlands-palms-1600.jpg"
+              alt="Westlands skyline with a palm tree and the expressway"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/garden-tower.jpg"
+              alt="Nairobi tower framed by palms and gardens"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             />
             <img
-              src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/upper-hill-1600.jpg"
+              alt="Modern architecture in Upper Hill, Nairobi"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1453945619913-79ec89a82c51?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/giraffe-herd-1600.jpg"
+              alt="Three giraffes in Nairobi National Park against the city skyline"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1489493887464-892be6d1daae?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/park-panorama-1600.jpg"
+              alt="Nairobi skyline beyond the green landscape of Nairobi National Park"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1575505586569-646b2ca898fc?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/city-towers-1600.jpg"
+              alt="Nairobi city centre with modern towers and mosque minarets"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/city-treetops.jpg"
+              alt="Nairobi skyline above the city treetops"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/garden-tower.jpg"
+              alt="Nairobi tower framed by palms and gardens"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             />
@@ -3514,64 +3721,64 @@
             class="flex w-max animate-marquee gap-4 motion-reduce:animate-none"
           >
             <img
-              src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/zebras-skyline.jpg"
+              alt="Zebras in Nairobi National Park with the city skyline beyond"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/giraffe-herd-1600.jpg"
+              alt="Three giraffes in Nairobi National Park against the city skyline"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/giraffe-park.jpg"
+              alt="Giraffe in Nairobi National Park against the Nairobi skyline"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/architecture.jpg"
+              alt="Looking up between Nairobi city buildings"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1479142506502-19b3a3b7ff33?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/clock-tower-1600.jpg"
+              alt="Historic stone clock tower in Nairobi"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1593115057322-e94b77572f20?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/skyline-sunset.jpg"
+              alt="Nairobi skyline in warm evening light"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             />
             <img
-              src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/zebras-skyline.jpg"
+              alt="Zebras in Nairobi National Park with the city skyline beyond"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/giraffe-herd-1600.jpg"
+              alt="Three giraffes in Nairobi National Park against the city skyline"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/park-panorama-1600.jpg"
+              alt="Nairobi skyline beyond the green landscape of Nairobi National Park"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/architecture.jpg"
+              alt="Looking up between Nairobi city buildings"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1479142506502-19b3a3b7ff33?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/clock-tower-1600.jpg"
+              alt="Historic stone clock tower in Nairobi"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             /><img
-              src="https://images.unsplash.com/photo-1593115057322-e94b77572f20?auto=format&fit=crop&w=600&q=70"
-              alt=""
+              src="assets/nairobi/upper-hill-1600.jpg"
+              alt="Modern architecture in Upper Hill, Nairobi"
               loading="lazy"
               class="h-48 w-72 rounded-lg object-cover"
             />
@@ -3731,6 +3938,9 @@
           >
           <a href="#founder" class="w-fit transition hover:text-white"
             >Our founder</a
+          >
+          <a href="#caseload" class="w-fit transition hover:text-white"
+            >Notable caseload</a
           >
           <a href="#clients" class="w-fit transition hover:text-white"
             >Who we act for</a
@@ -4047,29 +4257,12 @@
                 ease: "power2.inOut",
               },
               1.1,
-            )
-            .to(
-              "[data-hero-lines] path",
-              {
-                strokeDashoffset: 0,
-                duration: 2.6,
-                stagger: 0.09,
-                ease: "power2.inOut",
-              },
-              0.3,
             );
-          gsap.to("[data-hero-lines] g", {
-            x: -60,
-            duration: 7,
-            ease: "sine.inOut",
-            yoyo: true,
-            repeat: -1,
-          });
           gsap.to(bg, {
             yPercent: 12,
             ease: "none",
             scrollTrigger: {
-              trigger: bg.parentNode,
+              trigger: bg.closest(".nairobi-hero"),
               start: "top top",
               end: "bottom top",
               scrub: true,
