@@ -455,40 +455,414 @@
 
     <style>
       /* Nairobi hero: expansive landscape, editorial typography, clear contrast. */
-      .nairobi-hero { min-height: 940px; min-height: max(880px, 100svh); }
-      .hero-landscape { object-position: center 58%; }
-      .hero-shade { background: linear-gradient(90deg,rgba(19,18,31,.82),rgba(19,18,31,.38) 48%,rgba(19,18,31,.08) 80%),linear-gradient(180deg,rgba(19,18,31,.65),rgba(19,18,31,.12) 45%,rgba(19,18,31,.08) 65%,rgba(19,18,31,.86)); }
-      .hero-content { padding-top: clamp(64px,9vh,120px); padding-bottom: 220px; justify-content: flex-start; }
-      .hero-copy { gap: 28px; max-width: 1100px; }
-      .hero-eyebrow { display:flex;align-items:center;gap:14px;color:#f5e8d6;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase; }
-      .hero-eyebrow::before { content:"";width:36px;height:1px;background:#e2bd83;flex-shrink:0; }
-      .hero-title { font-size:clamp(58px,6.7vw,108px);line-height:1.02;letter-spacing:-.045em;font-weight:400;text-shadow:0 2px 24px #14121f33; }
-      .hero-perspective { color:#ead4af;font-style:italic; }
-      .hero-description { max-width:440px;font-size:17px;line-height:1.8; }
-      .hero-actions { margin-top:4px; }
-      .hero-location { position:absolute;right:80px;bottom:38px;display:flex;gap:14px;align-items:center;color:#fff;font-size:11px;letter-spacing:.16em;text-transform:uppercase; }
-      .hero-location-line { width:38px;height:1px;background:#e2bd83; }
-      .hero-location small { display:block;margin-top:7px;font-size:11px;letter-spacing:.03em;text-transform:none;color:#e5dfd5; }
-      .hero-credentials { background:rgba(20,18,31,.9); }
-      .hero-credentials dl { padding-top:24px;padding-bottom:24px; }
-      @media (max-width:1023px) { .hero-location { right:32px; } .hero-content { padding-bottom:180px; } }
-      @media (max-width:640px) {
-        .nairobi-hero { min-height:100svh; }
-        .hero-landscape { object-position:35% center; }
-        .hero-shade { background:linear-gradient(90deg,rgba(19,18,31,.78),rgba(19,18,31,.3)),linear-gradient(180deg,rgba(19,18,31,.65),transparent 55%,rgba(19,18,31,.85)); }
-        .hero-content { padding-top:64px;padding-bottom:155px; }
-        .hero-copy { gap:24px; }
-        .hero-title { font-size:clamp(42px,8.5vw,56px);line-height:1.08;letter-spacing:-.04em; }
-        .hero-eyebrow { font-size:9px;letter-spacing:.13em;gap:10px; }
-        .hero-eyebrow::before { width:20px; }
-        .hero-description { font-size:15px;max-width:330px; }
-        .hero-actions { gap:12px; }
-        .hero-location { left:20px;right:20px;bottom:28px;font-size:9px; }
-        .hero-credentials dl { gap:20px 12px; }
-        .hero-credentials dl > div { gap:10px; }
-        .hero-credentials dd { font-size:24px; }
-        .hero-credentials dt { font-size:11px; }
-        .hero-credentials dl > div > span { width:32px;height:32px; }
+      .nairobi-hero {
+        min-height: 940px;
+        min-height: max(880px, 100svh);
+      }
+      .hero-landscape {
+        object-position: center 58%;
+      }
+      .hero-shade {
+        background:
+          linear-gradient(
+            90deg,
+            rgba(19, 18, 31, 0.82),
+            rgba(19, 18, 31, 0.38) 48%,
+            rgba(19, 18, 31, 0.08) 80%
+          ),
+          linear-gradient(
+            180deg,
+            rgba(19, 18, 31, 0.65),
+            rgba(19, 18, 31, 0.12) 45%,
+            rgba(19, 18, 31, 0.08) 65%,
+            rgba(19, 18, 31, 0.86)
+          );
+      }
+      .hero-content {
+        padding-top: clamp(48px, 6vh, 80px);
+        padding-bottom: 150px;
+        justify-content: flex-start;
+      }
+      .hero-copy {
+        gap: 28px;
+        max-width: 1100px;
+      }
+      .hero-eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        color: #f5e8d6;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+      }
+      .hero-eyebrow::before {
+        content: "";
+        width: 36px;
+        height: 1px;
+        background: #e2bd83;
+        flex-shrink: 0;
+      }
+      .hero-title {
+        font-size: clamp(58px, 5.8vw, 92px);
+        line-height: 1.02;
+        letter-spacing: -0.045em;
+        font-weight: 400;
+        text-shadow: 0 2px 24px #14121f33;
+      }
+      .hero-perspective {
+        color: #ead4af;
+        font-style: italic;
+      }
+      .hero-description {
+        max-width: 440px;
+        font-size: 17px;
+        line-height: 1.8;
+      }
+      .hero-actions {
+        margin-top: 4px;
+      }
+      .hero-location {
+        position: absolute;
+        right: 80px;
+        bottom: 38px;
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        color: #fff;
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+      .hero-location-line {
+        width: 38px;
+        height: 1px;
+        background: #e2bd83;
+      }
+      .hero-location small {
+        display: block;
+        margin-top: 7px;
+        font-size: 11px;
+        letter-spacing: 0.03em;
+        text-transform: none;
+        color: #e5dfd5;
+      }
+      .hero-credentials {
+        background: rgba(20, 18, 31, 0.9);
+      }
+      .hero-credentials dl {
+        padding-top: 24px;
+        padding-bottom: 24px;
+      }
+      @media (max-width: 1023px) {
+        .hero-location {
+          right: 32px;
+        }
+        .hero-content {
+          padding-bottom: 180px;
+        }
+      }
+      @media (max-width: 640px) {
+        .nairobi-hero {
+          min-height: 100svh;
+        }
+        .hero-landscape {
+          object-position: 35% center;
+        }
+        .hero-shade {
+          background:
+            linear-gradient(
+              90deg,
+              rgba(19, 18, 31, 0.78),
+              rgba(19, 18, 31, 0.3)
+            ),
+            linear-gradient(
+              180deg,
+              rgba(19, 18, 31, 0.65),
+              transparent 55%,
+              rgba(19, 18, 31, 0.85)
+            );
+        }
+        .hero-content {
+          padding-top: 64px;
+          padding-bottom: 155px;
+        }
+        .hero-copy {
+          gap: 24px;
+        }
+        .hero-title {
+          font-size: clamp(42px, 8.5vw, 56px);
+          line-height: 1.08;
+          letter-spacing: -0.04em;
+        }
+        .hero-eyebrow {
+          font-size: 9px;
+          letter-spacing: 0.13em;
+          gap: 10px;
+        }
+        .hero-eyebrow::before {
+          width: 20px;
+        }
+        .hero-description {
+          font-size: 15px;
+          max-width: 330px;
+        }
+        .hero-actions {
+          gap: 12px;
+        }
+        .hero-location {
+          left: 20px;
+          right: 20px;
+          bottom: 28px;
+          font-size: 9px;
+        }
+        .hero-credentials dl {
+          gap: 20px 12px;
+          grid-template-columns: 1fr;
+        }
+        .hero-credentials dl > div {
+          gap: 14px;
+        }
+        .hero-credentials dd {
+          font-size: 24px;
+        }
+        .hero-credentials dt {
+          font-size: 12px;
+        }
+        .hero-credentials dl > div > span {
+          width: 32px;
+          height: 32px;
+        }
+      }
+      #practice-detail details,
+      .practice-group {
+        scroll-margin-top: 24px;
+      }
+      .practice-card {
+        min-width: 0;
+      }
+    </style>
+
+    <style>
+      .practice-disclosures {
+        display: grid;
+        gap: 16px;
+      }
+      .practice-disclosure {
+        border: 1px solid #ded9d2;
+        border-radius: 14px;
+        background: #fff;
+        overflow: hidden;
+      }
+      .practice-disclosure > summary,
+      .focus-disclosure > summary {
+        list-style: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 26px 30px;
+      }
+      .practice-disclosure > summary::-webkit-details-marker,
+      .focus-disclosure > summary::-webkit-details-marker {
+        display: none;
+      }
+      .practice-number {
+        font-size: 14px;
+        color: #8a7466;
+        letter-spacing: 0.1em;
+      }
+      .practice-summary-title {
+        flex: 1;
+        font-size: 26px;
+        line-height: 1.25;
+        color: #1a1433;
+      }
+      .practice-summary-title small {
+        display: block;
+        margin-top: 8px;
+        font-size: 12px;
+        color: #766c65;
+      }
+      .disclosure-icon {
+        font-size: 26px;
+        font-weight: 300;
+        transition: transform 0.2s;
+        flex-shrink: 0;
+      }
+      .practice-disclosure[open] > summary > .disclosure-icon,
+      .focus-disclosure[open] > summary > .disclosure-icon {
+        transform: rotate(45deg);
+      }
+      .practice-disclosure[open] > summary {
+        border-bottom: 1px solid #e9e4dd;
+      }
+      .practice-body {
+        padding: 30px;
+      }
+      .practice-description {
+        max-width: 760px;
+        line-height: 1.8;
+        margin-bottom: 30px;
+      }
+      .focus-heading {
+        font-size: 24px;
+        color: #1a1433;
+      }
+      .focus-instruction {
+        font-size: 14px;
+        color: #766c65;
+        margin: 8px 0 18px;
+      }
+      .focus-list {
+        display: grid;
+        gap: 10px;
+      }
+      .focus-disclosure {
+        border: 1px solid #e5dfd8;
+        border-radius: 8px;
+        background: #faf8f4;
+      }
+      .focus-disclosure > summary {
+        padding: 18px 22px;
+        justify-content: space-between;
+        color: #1a1433;
+        font-weight: 500;
+      }
+      .focus-body {
+        padding: 0 22px 24px;
+      }
+      .focus-body h5 {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: #766c65;
+        margin: 8px 0 16px;
+      }
+      .focus-body ul {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px 28px;
+        list-style: disc;
+        padding-left: 20px;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      .practice-matters {
+        border-top: 1px solid #e5dfd8;
+        margin-top: 36px;
+        padding-top: 30px;
+        scroll-margin-top: 24px;
+      }
+      .practice-kicker {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        color: #8a7466;
+        margin-bottom: 10px;
+      }
+      .practice-matters > h3 {
+        font-size: 30px;
+        line-height: 1.2;
+        color: #1a1433;
+      }
+      .experience-attribution {
+        font-size: 14px;
+        line-height: 1.7;
+        color: #766c65;
+        max-width: 800px;
+        margin: 14px 0 24px;
+      }
+      .matter-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        border: 1px solid #e5dfd8;
+        border-radius: 10px;
+        overflow: hidden;
+        gap: 1px;
+        background: #e5dfd8;
+      }
+      .matter-grid article {
+        padding: 24px;
+      }
+      .matter-grid article > p:last-child {
+        font-size: 14px;
+        line-height: 1.7;
+      }
+      .matter-grid article > span {
+        font-size: 10px;
+      }
+      .maritime-matters {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+      .maritime-matters article {
+        padding: 26px;
+        background: #faf8f4;
+        border: 1px solid #e5dfd8;
+        border-radius: 10px;
+      }
+      .maritime-matters h4 {
+        font-size: 25px;
+        line-height: 1.25;
+        color: #1a1433;
+        margin-bottom: 20px;
+      }
+      .maritime-matters dl {
+        display: grid;
+        gap: 18px;
+        font-size: 14px;
+        line-height: 1.7;
+      }
+      .maritime-matters dt {
+        font-weight: 600;
+        color: #1a1433;
+        margin-bottom: 4px;
+      }
+      summary:focus-visible {
+        outline: 2px solid #a24c1a;
+        outline-offset: -4px;
+      }
+      @media (max-width: 900px) {
+        .matter-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 640px) {
+        .practice-disclosure > summary {
+          padding: 20px 16px;
+          gap: 12px;
+        }
+        .practice-summary-title {
+          font-size: 21px;
+        }
+        .practice-body {
+          padding: 20px 16px;
+        }
+        .focus-disclosure > summary {
+          padding: 16px;
+          font-size: 15px;
+          gap: 12px;
+        }
+        .focus-body {
+          padding: 0 16px 20px;
+        }
+        .focus-body ul,
+        .matter-grid,
+        .maritime-matters {
+          grid-template-columns: 1fr;
+        }
+        .practice-matters > h3 {
+          font-size: 25px;
+        }
+        .matter-grid article {
+          padding: 22px;
+        }
+        .maritime-matters article {
+          padding: 20px;
+        }
       }
     </style>
   </head>
@@ -685,12 +1059,29 @@
       class="nairobi-hero relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-ink"
     >
       <picture>
-        <source media="(max-width: 640px)" srcset="assets/nairobi/giraffe-skyline-960.jpg 960w, assets/nairobi/giraffe-skyline-1920.jpg 1920w" sizes="100vw" />
-        <img data-hero-bg fetchpriority="high" width="3840" height="2560"
+        <source
+          media="(max-width: 640px)"
+          srcset="
+            assets/nairobi/giraffe-skyline-960.jpg   960w,
+            assets/nairobi/giraffe-skyline-1920.jpg 1920w
+          "
+          sizes="100vw"
+        />
+        <img
+          data-hero-bg
+          fetchpriority="high"
+          width="3840"
+          height="2560"
           src="assets/nairobi/giraffe-herd-1600.jpg"
-          srcset="assets/nairobi/giraffe-herd-800.jpg 800w, assets/nairobi/giraffe-herd-1600.jpg 1600w, assets/nairobi/giraffe-herd-high-res.jpg 3840w"
-          sizes="100vw" alt="Giraffes in Nairobi National Park, with the city skyline on the horizon"
-          class="hero-landscape absolute inset-0 -z-20 h-full w-full object-cover" />
+          srcset="
+            assets/nairobi/giraffe-herd-800.jpg       800w,
+            assets/nairobi/giraffe-herd-1600.jpg     1600w,
+            assets/nairobi/giraffe-herd-high-res.jpg 3840w
+          "
+          sizes="100vw"
+          alt="Giraffes in Nairobi National Park, with the city skyline on the horizon"
+          class="hero-landscape absolute inset-0 -z-20 h-full w-full object-cover"
+        />
       </picture>
       <div class="hero-shade absolute inset-0 -z-10" aria-hidden="true"></div>
 
@@ -773,7 +1164,7 @@
                         I. Dispute resolution
                       </p>
                       <a
-                        href="#practice-detail"
+                        href="#commercial-litigation"
                         class="rounded-md p-2 hover:bg-cream"
                         ><span class="block font-medium text-ink"
                           >Commercial Litigation &amp; Arbitration</span
@@ -782,7 +1173,7 @@
                         ></a
                       >
                       <a
-                        href="#practice-detail"
+                        href="#employment-labour"
                         class="rounded-md p-2 hover:bg-cream"
                         ><span class="block font-medium text-ink"
                           >Employment &amp; Labour</span
@@ -791,7 +1182,7 @@
                         ></a
                       >
                       <a
-                        href="#practice-detail"
+                        href="#land-property"
                         class="rounded-md p-2 hover:bg-cream"
                         ><span class="block font-medium text-ink"
                           >Land, Property &amp; Real Estate</span
@@ -807,7 +1198,7 @@
                         II. Shipping &amp; logistics
                       </p>
                       <a
-                        href="#practice-detail"
+                        href="#vessels-admiralty"
                         class="rounded-md p-2 hover:bg-cream"
                         ><span class="block font-medium text-ink"
                           >Admiralty Litigation</span
@@ -816,7 +1207,7 @@
                         ></a
                       >
                       <a
-                        href="#practice-detail"
+                        href="#vessels-admiralty"
                         class="rounded-md p-2 hover:bg-cream"
                         ><span class="block font-medium text-ink"
                           >Vessel Arrest &amp; Release</span
@@ -825,7 +1216,7 @@
                         ></a
                       >
                       <a
-                        href="#practice-detail"
+                        href="#cargo-contracts"
                         class="rounded-md p-2 hover:bg-cream"
                         ><span class="block font-medium text-ink"
                           >Cargo &amp; Marine Insurance</span
@@ -841,7 +1232,7 @@
                         III. Trade &amp; investment
                       </p>
                       <a
-                        href="#practice-detail"
+                        href="#trade-disputes"
                         class="rounded-md p-2 hover:bg-cream"
                         ><span class="block font-medium text-ink"
                           >Trade &amp; Investment Disputes</span
@@ -850,7 +1241,7 @@
                         ></a
                       >
                       <a
-                        href="#practice-detail"
+                        href="#trade-advisory"
                         class="rounded-md p-2 hover:bg-cream"
                         ><span class="block font-medium text-ink"
                           >International Trade Advisory</span
@@ -859,7 +1250,7 @@
                         ></a
                       >
                       <a
-                        href="#practice-detail"
+                        href="#investment-protection"
                         class="rounded-md p-2 hover:bg-cream"
                         ><span class="block font-medium text-ink"
                           >Foreign Investment &amp; Protection</span
@@ -932,17 +1323,17 @@
               </summary>
               <div class="grid gap-x-6 gap-y-1 pb-3 sm:grid-cols-3">
                 <a
-                  href="#practice-detail"
+                  href="#dispute-resolution"
                   class="py-1.5 text-sm text-mist hover:text-white"
                   >Dispute Resolution</a
                 >
                 <a
-                  href="#practice-detail"
+                  href="#shipping-logistics"
                   class="py-1.5 text-sm text-mist hover:text-white"
                   >Shipping &amp; Logistics</a
                 >
                 <a
-                  href="#practice-detail"
+                  href="#trade-investment"
                   class="py-1.5 text-sm text-mist hover:text-white"
                   >Trade &amp; Investment</a
                 >
@@ -973,22 +1364,16 @@
           <span data-load="badge" class="hero-eyebrow"
             >Rooted in Nairobi. Focused beyond borders.</span
           >
-          <h1
-            class="hero-title font-display text-white"
-          >
-            <span data-load="l1" class="block">Specialist Expertise</span
-            ><span
-              data-load="l2"
-              class="hero-perspective block"
-              >Broader Perspective</span
+          <h1 class="hero-title font-display text-white">
+            <span data-load="l1" class="block">A boutique firm</span
+            ><span data-load="l2" class="hero-perspective block"
+              >for matters where<br />the stakes are high.</span
             >
           </h1>
-          <p
-            data-load="text"
-            class="hero-description text-white/90"
-          >
-            Clear strategy. Resolute advocacy. A boutique Nairobi law firm
-            advising on complex legal and commercial matters in Kenya and across borders.
+          <p data-load="text" class="hero-description text-white/90">
+            We represent and advise businesses, investors, institutions and
+            individuals in complex legal and commercial matters, in Kenya and
+            across borders.
           </p>
           <div data-load="media" class="hero-actions flex flex-wrap gap-3">
             <a href="#contact" class="btn btn-light"
@@ -1005,7 +1390,11 @@
         </div>
         <div class="hero-location" aria-label="Photograph location">
           <span class="hero-location-line" aria-hidden="true"></span>
-          <span>Nairobi National Park<small>A different perspective. A wider horizon.</small></span>
+          <span
+            >Nairobi National Park<small
+              >A different perspective. A wider horizon.</small
+            ></span
+          >
         </div>
       </section>
 
@@ -1015,7 +1404,7 @@
       >
         <div class="absolute inset-x-0 top-0 h-0.5 bg-kn opacity-80"></div>
         <dl
-          class="container-site grid grid-cols-2 gap-y-8 py-8 lg:grid-cols-4 lg:divide-x lg:divide-white/15"
+          class="container-site grid grid-cols-1 gap-y-8 py-8 sm:grid-cols-3 sm:divide-x sm:divide-white/15"
         >
           <div class="flex items-center gap-4 lg:px-8 lg:first:pl-0">
             <span
@@ -1040,7 +1429,7 @@
               >
                 10+
               </dd>
-              <dt class="text-sm text-mist">Years of legal experience</dt>
+              <dt class="text-sm text-mist">Founder’s legal experience</dt>
             </div>
           </div>
           <div class="flex items-center gap-4 lg:px-8">
@@ -1093,35 +1482,8 @@
                 USD 4.65M
               </dd>
               <dt class="text-sm text-mist">
-                Claim dismissed for logistics clients
+                Claim dismissed in a matter handled by our founder
               </dt>
-            </div>
-          </div>
-          <div class="flex items-center gap-4 lg:px-8">
-            <span
-              class="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-white/10 text-brand-light"
-              ><svg
-                viewBox="0 0 24 24"
-                class="h-6 w-6"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path
-                  d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"
-                /></svg
-            ></span>
-            <div>
-              <dd
-                data-counter
-                class="font-display text-3xl font-normal text-white tabular-nums"
-              >
-                Top 50
-              </dd>
-              <dt class="text-sm text-mist">Litigation practitioners, 2026</dt>
             </div>
           </div>
         </dl>
@@ -1129,201 +1491,596 @@
     </div>
 
     <main>
-      <!-- ============================ RECOGNITION ============================ -->
-      <section class="bg-ink py-20 lg:py-32">
-        <div
-          class="container-site grid items-center gap-12 lg:grid-cols-2 lg:gap-20"
-        >
-          <div class="relative">
-            <img
-              data-reveal
-              src="assets/kevin-kinuthia.jpg"
-              alt="Kevin Kinuthia, Founder of KN Lex"
-              loading="lazy"
-              class="aspect-[4/3] w-full rounded-xl bg-peach object-cover object-top"
-            />
-            <div
-              data-pop
-              class="absolute left-4 top-4 rounded-lg bg-white/90 px-4 py-3 text-sm text-graphite shadow-lg backdrop-blur"
-            >
-              <div class="font-display text-lg font-semibold text-brand">
-                Nairobi Legal Awards
-              </div>
-              <div>2026 recognition</div>
-            </div>
-            <div
-              data-pop
-              class="absolute -bottom-6 right-4 flex items-center gap-4 rounded-lg bg-cream px-5 py-4 shadow-xl sm:right-8"
-            >
-              <div
-                data-counter
-                class="font-display text-5xl font-light text-brand"
-              >
-                10+
-              </div>
-              <div class="text-sm leading-tight">
-                <div class="text-stone">Years of</div>
-                <div class="font-semibold text-ink">legal experience</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="flex flex-col gap-6 pt-6 lg:pt-0">
-            <div
-              data-rise
-              class="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
-            >
-              <span class="h-0.5 w-10 bg-kn"></span>Recognised by the profession
-            </div>
-            <h2 class="h2 !text-white">
-              Careful analysis.<br />Strategic advocacy.
+      <!-- ============================ PRACTICE AREAS ============================ -->
+      <section id="expertise" class="bg-white py-16 lg:py-24">
+        <div class="container-site">
+          <div class="mb-10 flex max-w-2xl flex-col gap-5">
+            <span class="badge">Our expertise</span>
+            <h2 class="h2">
+              Three connected practices.<br />Focused on your interests.
             </h2>
-            <p class="lead !text-mist">
-              In 2026 our founder, Kevin Kinuthia, was named among the Top 50
-              Leading External Litigation Practitioners in Kenya and Second
-              Runner-Up, Manager/Partner of the Year, at the Nairobi Legal
-              Awards, and listed among the Top 100 Litigation Lawyers in Kenya
-              by The Lawyer Africa.
+            <p class="lead">
+              Explore the practice relevant to your matter and the areas where
+              we can help.
             </p>
-
-            <div
-              data-laurels
-              data-stagger
-              class="mt-4 grid grid-cols-2 gap-px overflow-hidden rounded-lg bg-white/15 sm:grid-cols-4"
+          </div>
+          <div class="grid gap-5 md:grid-cols-3">
+            <a
+              href="#dispute-resolution"
+              class="practice-card group relative flex min-h-[28rem] flex-col justify-between overflow-hidden rounded-xl bg-ink p-7 text-white focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-brand"
             >
+              <img
+                src="assets/nairobi/city-towers-1600.jpg"
+                alt="Nairobi city centre"
+                loading="lazy"
+                class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
+              />
               <div
-                class="flex flex-col items-center gap-3 bg-ink px-3 py-6 text-center"
+                class="absolute inset-0 bg-[linear-gradient(180deg,#1a1433bb,#1a143366_30%,#1a1433f2)]"
+                aria-hidden="true"
+              ></div>
+              <span class="relative text-sm tracking-[.2em] text-white/80"
+                >I</span
               >
-                <div
-                  class="relative grid h-32 w-32 place-items-center text-mist/50"
-                >
-                  <svg
-                    class="laurel-l absolute inset-0 h-full w-full"
-                    aria-hidden="true"
+              <div class="relative">
+                <h3 class="font-display text-3xl leading-tight text-white">
+                  Dispute Resolution
+                </h3>
+                <p class="mt-4 text-sm leading-relaxed text-white/85">
+                  Commercial litigation and arbitration, employment and labour
+                  relations, and land and property disputes.
+                </p>
+                <span
+                  class="mt-7 flex items-center justify-between border-t border-white/30 pt-5 text-sm font-semibold"
+                  >Explore areas of focus
+                  <svg class="h-5 w-5" aria-hidden="true">
+                    <use href="#arrow-ne" /></svg
+                ></span>
+              </div> </a
+            ><a
+              href="#shipping-logistics"
+              class="practice-card group relative flex min-h-[28rem] flex-col justify-between overflow-hidden rounded-xl bg-ink p-7 text-white focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-brand"
+            >
+              <img
+                src="assets/nairobi/westlands-palms-1600.jpg"
+                alt="Westlands skyline and the Nairobi expressway"
+                loading="lazy"
+                class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
+              />
+              <div
+                class="absolute inset-0 bg-[linear-gradient(180deg,#1a1433bb,#1a143366_30%,#1a1433f2)]"
+                aria-hidden="true"
+              ></div>
+              <span class="relative text-sm tracking-[.2em] text-white/80"
+                >II</span
+              >
+              <div class="relative">
+                <h3 class="font-display text-3xl leading-tight text-white">
+                  Shipping &amp; Logistics
+                </h3>
+                <p class="mt-4 text-sm leading-relaxed text-white/85">
+                  Admiralty litigation, vessel arrest, cargo claims, marine
+                  insurance and the maritime supply chain.
+                </p>
+                <span
+                  class="mt-7 flex items-center justify-between border-t border-white/30 pt-5 text-sm font-semibold"
+                  >Explore areas of focus
+                  <svg class="h-5 w-5" aria-hidden="true">
+                    <use href="#arrow-ne" /></svg
+                ></span>
+              </div> </a
+            ><a
+              href="#trade-investment"
+              class="practice-card group relative flex min-h-[28rem] flex-col justify-between overflow-hidden rounded-xl bg-ink p-7 text-white focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-brand"
+            >
+              <img
+                src="assets/nairobi/park-panorama-1600.jpg"
+                alt="Nairobi skyline from the national park"
+                loading="lazy"
+                class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
+              />
+              <div
+                class="absolute inset-0 bg-[linear-gradient(180deg,#1a1433bb,#1a143366_30%,#1a1433f2)]"
+                aria-hidden="true"
+              ></div>
+              <span class="relative text-sm tracking-[.2em] text-white/80"
+                >III</span
+              >
+              <div class="relative">
+                <h3 class="font-display text-3xl leading-tight text-white">
+                  International Trade &amp; Investment
+                </h3>
+                <p class="mt-4 text-sm leading-relaxed text-white/85">
+                  Cross-border disputes, international trade advisory, and
+                  foreign investment protection.
+                </p>
+                <span
+                  class="mt-7 flex items-center justify-between border-t border-white/30 pt-5 text-sm font-semibold"
+                  >Explore areas of focus
+                  <svg class="h-5 w-5" aria-hidden="true">
+                    <use href="#arrow-ne" /></svg
+                ></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ PRACTICE FOCUS & EXPERIENCE ============================ -->
+      <section id="practice-detail" class="bg-cream py-12 lg:py-16">
+        <div class="container-site">
+          <div class="mb-8">
+            <span class="badge">Areas of focus &amp; experience</span>
+            <h2 class="h2 mt-5">The expertise. The experience behind it.</h2>
+          </div>
+          <div class="practice-disclosures">
+            <details
+              id="dispute-resolution"
+              class="practice-disclosure"
+              name="practice"
+            >
+              <summary>
+                <span class="practice-number">I</span
+                ><span class="practice-summary-title"
+                  >Dispute Resolution<small>3 areas of focus</small></span
+                ><span class="disclosure-icon" aria-hidden="true">+</span>
+              </summary>
+              <div class="practice-body">
+                <p class="practice-description">
+                  We help clients assess their position, choose the right forum
+                  and pursue a practical resolution through negotiation,
+                  mediation, arbitration or litigation.
+                </p>
+                <h3 class="focus-heading">Areas of focus</h3>
+                <p class="focus-instruction">
+                  Select an area to explore our competencies.
+                </p>
+                <div class="focus-list">
+                  <details
+                    id="commercial-litigation"
+                    class="focus-disclosure"
+                    name="focus-commercial"
                   >
-                    <use href="#laurel" />
-                  </svg>
-                  <svg
-                    class="laurel-r absolute inset-0 h-full w-full -scale-x-100"
-                    aria-hidden="true"
+                    <summary>
+                      <span>Commercial Litigation &amp; Arbitration</span
+                      ><span class="disclosure-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="focus-body">
+                      <h5>Competencies</h5>
+                      <ul>
+                        <li>Commercial and contractual disputes</li>
+                        <li>Domestic and international arbitration</li>
+                        <li>Shareholder and corporate governance</li>
+                        <li>Banking and financial disputes</li>
+                        <li>Insolvency and debt recovery</li>
+                        <li>Construction and infrastructure</li>
+                        <li>Insurance and indemnity</li>
+                        <li>Enforcement and challenges to arbitral awards</li>
+                        <li>Foreign judgments</li>
+                      </ul>
+                    </div>
+                  </details>
+                  <details
+                    id="employment-labour"
+                    class="focus-disclosure"
+                    name="focus-employment"
                   >
-                    <use href="#laurel" />
-                  </svg>
-                  <div
-                    class="award-mark flex flex-col items-center leading-none"
+                    <summary>
+                      <span>Employment &amp; Labour Relations</span
+                      ><span class="disclosure-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="focus-body">
+                      <h5>Competencies</h5>
+                      <ul>
+                        <li>Unfair termination</li>
+                        <li>Constructive dismissal</li>
+                        <li>Discrimination and harassment</li>
+                        <li>Mutual separation</li>
+                        <li>Redundancy and restructuring</li>
+                        <li>Disciplinary proceedings</li>
+                        <li>Constitutional employment claims</li>
+                        <li>Outsourcing and independent contractors</li>
+                      </ul>
+                    </div>
+                  </details>
+                  <details
+                    id="land-property"
+                    class="focus-disclosure"
+                    name="focus-land"
                   >
-                    <span class="text-xs text-brand-light">★</span
-                    ><span
-                      class="mt-1 font-display text-xl font-semibold text-white"
-                      >Top 50</span
-                    ><span
-                      class="mt-1 max-w-[4.25rem] text-[0.55rem] uppercase leading-tight tracking-wider text-mist"
-                      >External litigation</span
-                    >
+                    <summary>
+                      <span>Land, Property &amp; Real Estate</span
+                      ><span class="disclosure-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="focus-body">
+                      <h5>Competencies</h5>
+                      <ul>
+                        <li>Ownership and title</li>
+                        <li>Boundary and possession</li>
+                        <li>Trusts and beneficial ownership</li>
+                        <li>Compulsory acquisition and compensation</li>
+                        <li>Commercial landlord and tenant</li>
+                        <li>Property development</li>
+                        <li>Mortgage enforcement</li>
+                        <li>Property fraud</li>
+                      </ul>
+                    </div>
+                  </details>
+                </div>
+                <div id="caseload" class="practice-matters" tabindex="-1">
+                  <p class="practice-kicker">Founder’s experience</p>
+                  <h3>Notable disputes caseload</h3>
+                  <p class="experience-attribution">
+                    Selected matters from founder Kevin Kinuthia’s prior
+                    professional experience.
+                  </p>
+                  <div class="matter-grid">
+                    <article class="flex flex-col gap-4 bg-white p-8">
+                      <span
+                        class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                        >Commercial · International contracts</span
+                      >
+                      <p class="font-display text-4xl font-light text-brand">
+                        USD 4.65M
+                      </p>
+                      <h3 class="font-display text-xl text-ink">
+                        Claim dismissed
+                      </h3>
+                      <p class="text-graphite">
+                        A special damages claim over a multimodal mining
+                        equipment transaction, dismissed on a preliminary point
+                        of law for two leading East African logistics companies.
+                      </p>
+                    </article>
+                    <article class="flex flex-col gap-4 bg-white p-8">
+                      <span
+                        class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                        >Land · Class action</span
+                      >
+                      <p class="font-display text-4xl font-light text-brand">
+                        800+ acres
+                      </p>
+                      <h3 class="font-display text-xl text-ink">
+                        Title protected
+                      </h3>
+                      <p class="text-graphite">
+                        A corporate client’s registered interests successfully
+                        defended against claims founded on ancestral domain,
+                        intergenerational trust and historical injustice.
+                      </p>
+                    </article>
+                    <article class="flex flex-col gap-4 bg-white p-8">
+                      <span
+                        class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                        >Admiralty · Salvage</span
+                      >
+                      <p class="font-display text-4xl font-light text-brand">
+                        Salvage
+                      </p>
+                      <h3 class="font-display text-xl text-ink">
+                        Indemnity claim struck out
+                      </h3>
+                      <p class="text-graphite">
+                        A co-defendant’s indemnity claim in a
+                        multi-million-dollar salvage dispute, struck out by
+                        applying principles of English admiralty law.
+                      </p>
+                    </article>
+                    <article class="flex flex-col gap-4 bg-white p-8">
+                      <span
+                        class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                        >Shipping · Cyber fraud</span
+                      >
+                      <p class="font-display text-4xl font-light text-brand">
+                        Cargo
+                      </p>
+                      <h3 class="font-display text-xl text-ink">
+                        Recovery, on an expedited route
+                      </h3>
+                      <p class="text-graphite">
+                        Acted for three foreign chemicals companies to recover
+                        cargo lost to cyber fraud, securing approval to proceed
+                        by case stated and saving significant demurrage and port
+                        storage costs.
+                      </p>
+                    </article>
+                    <article class="flex flex-col gap-4 bg-white p-8">
+                      <span
+                        class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                        >Land · Compulsory acquisition</span
+                      >
+                      <p class="font-display text-4xl font-light text-brand">
+                        Highway land
+                      </p>
+                      <h3 class="font-display text-xl text-ink">
+                        Road reserve claims challenged
+                      </h3>
+                      <p class="text-graphite">
+                        Acted for high-profile clients against KeNHA and the
+                        National Land Commission over Nairobi–Mombasa Highway
+                        properties, successfully challenging road reserve claims
+                        with historical survey plans.
+                      </p>
+                    </article>
+                    <article class="flex flex-col gap-4 bg-white p-8">
+                      <span
+                        class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
+                        >Employment · Class action</span
+                      >
+                      <p class="font-display text-4xl font-light text-brand">
+                        USD 338,000+
+                      </p>
+                      <h3 class="font-display text-xl text-ink">
+                        Class action defended
+                      </h3>
+                      <p class="text-graphite">
+                        Unfair termination claims against a packaging company,
+                        turning on a labour outsourcing agreement and the ban on
+                        single-use plastics.
+                      </p>
+                    </article>
                   </div>
                 </div>
-                <div class="text-sm text-mist">Nairobi Legal Awards 2026</div>
+                <a href="#contact" class="btn mt-8"
+                  >Discuss your matter<span class="btn-arrow"
+                    ><svg class="h-5 w-5" aria-hidden="true">
+                      <use href="#arrow-ne" /></svg></span
+                ></a>
               </div>
-              <div
-                class="flex flex-col items-center gap-3 bg-ink px-3 py-6 text-center"
-              >
-                <div
-                  class="relative grid h-32 w-32 place-items-center text-mist/50"
-                >
-                  <svg
-                    class="laurel-l absolute inset-0 h-full w-full"
-                    aria-hidden="true"
+            </details>
+            <details
+              id="shipping-logistics"
+              class="practice-disclosure"
+              name="practice"
+            >
+              <summary>
+                <span class="practice-number">II</span
+                ><span class="practice-summary-title"
+                  >Shipping &amp; Logistics<small>3 areas of focus</small></span
+                ><span class="disclosure-icon" aria-hidden="true">+</span>
+              </summary>
+              <div class="practice-body">
+                <p class="practice-description">
+                  We advise and represent shipowners, charterers, cargo
+                  interests, insurers and logistics businesses in maritime and
+                  shipping disputes.
+                </p>
+                <h3 class="focus-heading">Areas of focus</h3>
+                <p class="focus-instruction">
+                  Select an area to explore our competencies.
+                </p>
+                <div class="focus-list">
+                  <details
+                    id="vessels-admiralty"
+                    class="focus-disclosure"
+                    name="focus-vessels"
                   >
-                    <use href="#laurel" />
-                  </svg>
-                  <svg
-                    class="laurel-r absolute inset-0 h-full w-full -scale-x-100"
-                    aria-hidden="true"
+                    <summary>
+                      <span>Vessels &amp; Admiralty</span
+                      ><span class="disclosure-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="focus-body">
+                      <h5>Competencies</h5>
+                      <ul>
+                        <li>Admiralty litigation</li>
+                        <li>Vessel arrest and release</li>
+                        <li>Maritime liens and ship mortgages</li>
+                        <li>Salvage and collision</li>
+                      </ul>
+                    </div>
+                  </details>
+                  <details
+                    id="cargo-contracts"
+                    class="focus-disclosure"
+                    name="focus-cargo"
                   >
-                    <use href="#laurel" />
-                  </svg>
-                  <div
-                    class="award-mark flex flex-col items-center leading-none"
+                    <summary>
+                      <span>Cargo &amp; Contracts</span
+                      ><span class="disclosure-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="focus-body">
+                      <h5>Competencies</h5>
+                      <ul>
+                        <li>Cargo loss and damage</li>
+                        <li>Charterparty and ship management</li>
+                        <li>Marine insurance and subrogation</li>
+                      </ul>
+                    </div>
+                  </details>
+                  <details
+                    id="transport-ports"
+                    class="focus-disclosure"
+                    name="focus-transport"
                   >
-                    <span class="text-xs text-brand-light">★</span
-                    ><span
-                      class="mt-1 font-display text-xl font-semibold text-white"
-                      >2nd RU</span
-                    ><span
-                      class="mt-1 max-w-[4.25rem] text-[0.55rem] uppercase leading-tight tracking-wider text-mist"
-                      >Partner of the Year</span
-                    >
+                    <summary>
+                      <span>Transport &amp; Ports Management</span
+                      ><span class="disclosure-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="focus-body">
+                      <h5>Competencies</h5>
+                      <ul>
+                        <li>Port operations</li>
+                        <li>Multimodal transport</li>
+                        <li>Maritime arbitration</li>
+                      </ul>
+                    </div>
+                  </details>
+                </div>
+                <div class="practice-matters">
+                  <p class="practice-kicker">Founder’s experience</p>
+                  <h3>Maritime &amp; cargo: select experience</h3>
+                  <p class="experience-attribution">
+                    Selected matters from founder Kevin Kinuthia’s prior
+                    professional experience.
+                  </p>
+                  <div class="maritime-matters">
+                    <article>
+                      <p class="practice-kicker">Salvage · Admiralty</p>
+                      <h4>Indemnity claim struck out</h4>
+                      <dl>
+                        <div>
+                          <dt>Matter</dt>
+                          <dd>
+                            A multi-million-dollar salvage dispute involving an
+                            indemnity claim brought by a co-defendant.
+                          </dd>
+                        </div>
+                        <div>
+                          <dt>Result / role</dt>
+                          <dd>
+                            Successfully struck out the indemnity claim,
+                            applying principles of English admiralty law.
+                          </dd>
+                        </div>
+                        <div>
+                          <dt>Significance</dt>
+                          <dd>
+                            Removed a contested head of exposure within a
+                            high-value maritime dispute.
+                          </dd>
+                        </div>
+                      </dl>
+                    </article>
+                    <article>
+                      <p class="practice-kicker">Cargo · Cyber fraud</p>
+                      <h4>Cargo recovery, expedited route</h4>
+                      <dl>
+                        <div>
+                          <dt>Matter</dt>
+                          <dd>
+                            Cargo lost through cyber fraud, affecting three
+                            foreign companies in the specialised chemicals
+                            sector.
+                          </dd>
+                        </div>
+                        <div>
+                          <dt>Result / role</dt>
+                          <dd>
+                            Acted to recover the cargo and secured court
+                            approval to proceed by way of case stated.
+                          </dd>
+                        </div>
+                        <div>
+                          <dt>Significance</dt>
+                          <dd>
+                            The procedure enabled expedited resolution and saved
+                            significant demurrage and port storage costs.
+                          </dd>
+                        </div>
+                      </dl>
+                    </article>
                   </div>
                 </div>
-                <div class="text-sm text-mist">Nairobi Legal Awards 2026</div>
+                <a href="#contact" class="btn mt-8"
+                  >Discuss your matter<span class="btn-arrow"
+                    ><svg class="h-5 w-5" aria-hidden="true">
+                      <use href="#arrow-ne" /></svg></span
+                ></a>
               </div>
-              <div
-                class="flex flex-col items-center gap-3 bg-ink px-3 py-6 text-center"
-              >
-                <div
-                  class="relative grid h-32 w-32 place-items-center text-mist/50"
-                >
-                  <svg
-                    class="laurel-l absolute inset-0 h-full w-full"
-                    aria-hidden="true"
+            </details>
+            <details
+              id="trade-investment"
+              class="practice-disclosure"
+              name="practice"
+            >
+              <summary>
+                <span class="practice-number">III</span
+                ><span class="practice-summary-title"
+                  >International Trade &amp; Investment<small
+                    >3 areas of focus</small
+                  ></span
+                ><span class="disclosure-icon" aria-hidden="true">+</span>
+              </summary>
+              <div class="practice-body">
+                <p class="practice-description">
+                  We help businesses and investors manage cross-border legal
+                  risk, protect investments, comply with trade requirements and
+                  resolve international commercial disputes.
+                </p>
+                <h3 class="focus-heading">Areas of focus</h3>
+                <p class="focus-instruction">
+                  Select an area to explore our competencies.
+                </p>
+                <div class="focus-list">
+                  <details
+                    id="trade-disputes"
+                    class="focus-disclosure"
+                    name="focus-trade"
                   >
-                    <use href="#laurel" />
-                  </svg>
-                  <svg
-                    class="laurel-r absolute inset-0 h-full w-full -scale-x-100"
-                    aria-hidden="true"
+                    <summary>
+                      <span>Trade &amp; Investment Disputes</span
+                      ><span class="disclosure-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="focus-body">
+                      <h5>Competencies</h5>
+                      <ul>
+                        <li>Cross-border commercial claims</li>
+                        <li>International sale of goods</li>
+                        <li>International arbitration</li>
+                        <li>Investor-State disputes</li>
+                        <li>Trade-related regulatory disputes</li>
+                        <li>Investment protection instruments</li>
+                      </ul>
+                    </div>
+                  </details>
+                  <details
+                    id="trade-advisory"
+                    class="focus-disclosure"
+                    name="focus-trade"
                   >
-                    <use href="#laurel" />
-                  </svg>
-                  <div
-                    class="award-mark flex flex-col items-center leading-none"
+                    <summary>
+                      <span>International Trade Advisory</span
+                      ><span class="disclosure-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="focus-body">
+                      <h5>Competencies</h5>
+                      <ul>
+                        <li>Customs and trade compliance</li>
+                        <li>Trade remedies</li>
+                        <li>Dispute prevention</li>
+                      </ul>
+                    </div>
+                  </details>
+                  <details
+                    id="investment-protection"
+                    class="focus-disclosure"
+                    name="focus-investment"
                   >
-                    <span class="text-xs text-brand-light">★</span
-                    ><span
-                      class="mt-1 font-display text-xl font-semibold text-white"
-                      >Top 100</span
-                    ><span
-                      class="mt-1 max-w-[4.25rem] text-[0.55rem] uppercase leading-tight tracking-wider text-mist"
-                      >Litigation lawyers</span
-                    >
-                  </div>
+                    <summary>
+                      <span>Foreign Investment &amp; Protection</span
+                      ><span class="disclosure-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="focus-body">
+                      <h5>Competencies</h5>
+                      <ul>
+                        <li>Market entry and structuring</li>
+                        <li>Investment protection and risk</li>
+                        <li>Investment treaty considerations</li>
+                        <li>Regulatory compliance</li>
+                        <li>Government-investor arrangements</li>
+                        <li>Dispute avoidance</li>
+                        <li>Exit arrangements</li>
+                      </ul>
+                    </div>
+                  </details>
                 </div>
-                <div class="text-sm text-mist">The Lawyer Africa 2026</div>
-              </div>
-              <div
-                class="flex flex-col items-center gap-3 bg-ink px-3 py-6 text-center"
-              >
-                <div
-                  class="relative grid h-32 w-32 place-items-center text-mist/50"
-                >
-                  <svg
-                    class="laurel-l absolute inset-0 h-full w-full"
-                    aria-hidden="true"
-                  >
-                    <use href="#laurel" />
-                  </svg>
-                  <svg
-                    class="laurel-r absolute inset-0 h-full w-full -scale-x-100"
-                    aria-hidden="true"
-                  >
-                    <use href="#laurel" />
-                  </svg>
-                  <div
-                    class="award-mark flex flex-col items-center leading-none"
-                  >
-                    <span class="text-xs text-brand-light">★</span
-                    ><span
-                      class="mt-1 font-display text-xl font-semibold text-white"
-                      >Chambers</span
-                    ><span
-                      class="mt-1 max-w-[4.25rem] text-[0.55rem] uppercase leading-tight tracking-wider text-mist"
-                      >Featured author</span
-                    >
-                  </div>
+                <div class="practice-matters">
+                  <p class="practice-kicker">Founder’s experience</p>
+                  <h3>Grounded in international economic law</h3>
+                  <p class="experience-attribution">
+                    Kevin has taught International Economic Law, written and
+                    spoken on trade, investment and regional integration, and
+                    served on a pan-African committee on visa mobility and trade
+                    facilitation.
+                  </p>
                 </div>
-                <div class="text-sm text-mist">Global Practice Guides</div>
+                <a href="#contact" class="btn mt-8"
+                  >Discuss your matter<span class="btn-arrow"
+                    ><svg class="h-5 w-5" aria-hidden="true">
+                      <use href="#arrow-ne" /></svg></span
+                ></a>
               </div>
-            </div>
+            </details>
           </div>
         </div>
       </section>
@@ -1336,9 +2093,7 @@
           >
             <div class="flex max-w-2xl flex-col gap-5">
               <span class="badge">About us</span>
-              <h2 class="h2">
-                A boutique firm for matters where the stakes are high.
-              </h2>
+              <h2 class="h2">Focused counsel. Senior attention.</h2>
             </div>
             <p class="lead">
               We look beyond the legal question to its commercial and
@@ -1457,303 +2212,6 @@
         </div>
       </section>
 
-      <!-- ============================ PRACTICE AREAS ============================ -->
-      <section
-        id="expertise"
-        data-track-section
-        class="overflow-hidden bg-white py-20 lg:py-32"
-      >
-        <div class="container-site">
-          <div
-            class="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end"
-          >
-            <div class="flex max-w-2xl flex-col gap-5">
-              <span class="badge">Expertise</span>
-              <h2 class="h2">Three practices, one coherent strategy.</h2>
-            </div>
-            <div class="flex flex-col gap-5">
-              <p class="lead">
-                Dispute resolution, shipping and logistics, and international
-                trade and investment, each led with direct, personalised
-                attention.
-              </p>
-              <a href="#practice-detail" class="btn btn-line"
-                >See every focus area<span class="btn-arrow"
-                  ><svg class="h-5 w-5" aria-hidden="true">
-                    <use href="#arrow-ne" /></svg></span
-              ></a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Scroll-snap carousel -->
-        <div
-          data-track
-          data-stagger
-          data-native-scroll
-          class="flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-px-5 px-5 pb-6 sm:scroll-px-8 sm:px-8 lg:scroll-px-20 lg:px-20 [scrollbar-width:thin]"
-        >
-          <a
-            href="#practice-detail"
-            class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
-          >
-            <img
-              src="assets/nairobi/garden-tower.jpg"
-              alt="Nairobi tower framed by palms and gardens"
-              loading="lazy"
-              class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
-            />
-            <div
-              class="absolute inset-0 bg-[linear-gradient(180deg,#1a1433e6_0%,#1a143366_38%,#1a143340_55%,#1a1433f2_100%)]"
-            ></div>
-            <div class="relative flex flex-col gap-3">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
-                >I · 01</span
-              >
-              <h3 class="font-display text-3xl font-normal md:text-4xl">
-                Commercial Litigation &amp; Arbitration
-              </h3>
-              <p class="max-w-sm text-white/85">
-                Protecting commercial interests. Resolving complex disputes
-                arising from contracts, transactions and financial obligations.
-              </p>
-            </div>
-            <div
-              class="relative flex items-end justify-between gap-4 border-t border-white/20 pt-5"
-            >
-              <div>
-                <div data-counter class="font-display text-3xl">9</div>
-                <div class="text-sm text-mist">Focus areas</div>
-              </div>
-              <span class="text-sm">Dispute Resolution</span>
-            </div>
-            <span
-              class="absolute right-6 top-6 grid h-11 w-11 place-items-center rounded-full bg-white/15 backdrop-blur transition group-hover:rotate-45 group-hover:bg-brand"
-              ><svg class="h-5 w-5" aria-hidden="true">
-                <use href="#arrow-ne" /></svg
-            ></span>
-          </a>
-          <a
-            href="#practice-detail"
-            class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
-          >
-            <img
-              src="assets/nairobi/zebras-skyline.jpg"
-              alt="Zebras in Nairobi National Park with the city skyline beyond"
-              loading="lazy"
-              class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
-            />
-            <div
-              class="absolute inset-0 bg-[linear-gradient(180deg,#1a1433e6_0%,#1a143366_38%,#1a143340_55%,#1a1433f2_100%)]"
-            ></div>
-            <div class="relative flex flex-col gap-3">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
-                >I · 02</span
-              >
-              <h3 class="font-display text-3xl font-normal md:text-4xl">
-                Employment &amp; Labour Disputes
-              </h3>
-              <p class="max-w-sm text-white/85">
-                Navigating workplace conflict with clarity and judgment, for
-                employers, executives, professionals and employees.
-              </p>
-            </div>
-            <div
-              class="relative flex items-end justify-between gap-4 border-t border-white/20 pt-5"
-            >
-              <div>
-                <div data-counter class="font-display text-3xl">8</div>
-                <div class="text-sm text-mist">Focus areas</div>
-              </div>
-              <span class="text-sm">Dispute Resolution</span>
-            </div>
-            <span
-              class="absolute right-6 top-6 grid h-11 w-11 place-items-center rounded-full bg-white/15 backdrop-blur transition group-hover:rotate-45 group-hover:bg-brand"
-              ><svg class="h-5 w-5" aria-hidden="true">
-                <use href="#arrow-ne" /></svg
-            ></span>
-          </a>
-          <a
-            href="#practice-detail"
-            class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
-          >
-            <img
-              src="assets/nairobi/giraffe-park.jpg"
-              alt="Giraffe in Nairobi National Park against the Nairobi skyline"
-              loading="lazy"
-              class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
-            />
-            <div
-              class="absolute inset-0 bg-[linear-gradient(180deg,#1a1433e6_0%,#1a143366_38%,#1a143340_55%,#1a1433f2_100%)]"
-            ></div>
-            <div class="relative flex flex-col gap-3">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
-                >I · 03</span
-              >
-              <h3 class="font-display text-3xl font-normal md:text-4xl">
-                Land, Property &amp; Real Estate
-              </h3>
-              <p class="max-w-sm text-white/85">
-                Protecting property rights and resolving competing interests in
-                disputes with significant financial stakes.
-              </p>
-            </div>
-            <div
-              class="relative flex items-end justify-between gap-4 border-t border-white/20 pt-5"
-            >
-              <div>
-                <div data-counter class="font-display text-3xl">8</div>
-                <div class="text-sm text-mist">Focus areas</div>
-              </div>
-              <span class="text-sm">Dispute Resolution</span>
-            </div>
-            <span
-              class="absolute right-6 top-6 grid h-11 w-11 place-items-center rounded-full bg-white/15 backdrop-blur transition group-hover:rotate-45 group-hover:bg-brand"
-              ><svg class="h-5 w-5" aria-hidden="true">
-                <use href="#arrow-ne" /></svg
-            ></span>
-          </a>
-          <a
-            href="#practice-detail"
-            class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
-          >
-            <img
-              src="assets/nairobi/westlands-palms-1600.jpg"
-              alt="Westlands skyline with a palm tree and the expressway"
-              loading="lazy"
-              class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
-            />
-            <div
-              class="absolute inset-0 bg-[linear-gradient(180deg,#1a1433e6_0%,#1a143366_38%,#1a143340_55%,#1a1433f2_100%)]"
-            ></div>
-            <div class="relative flex flex-col gap-3">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
-                >II</span
-              >
-              <h3 class="font-display text-3xl font-normal md:text-4xl">
-                Shipping &amp; Logistics
-              </h3>
-              <p class="max-w-sm text-white/85">
-                Protecting interests across the maritime supply chain, under
-                Kenyan admiralty law and international maritime principles.
-              </p>
-            </div>
-            <div
-              class="relative flex items-end justify-between gap-4 border-t border-white/20 pt-5"
-            >
-              <div>
-                <div data-counter class="font-display text-3xl">9</div>
-                <div class="text-sm text-mist">Focus areas</div>
-              </div>
-              <span class="text-sm">Shipping &amp; Logistics</span>
-            </div>
-            <span
-              class="absolute right-6 top-6 grid h-11 w-11 place-items-center rounded-full bg-white/15 backdrop-blur transition group-hover:rotate-45 group-hover:bg-brand"
-              ><svg class="h-5 w-5" aria-hidden="true">
-                <use href="#arrow-ne" /></svg
-            ></span>
-          </a>
-          <a
-            href="#practice-detail"
-            class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
-          >
-            <img
-              src="assets/nairobi/clock-tower-1600.jpg"
-              alt="Historic stone clock tower in Nairobi"
-              loading="lazy"
-              class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
-            />
-            <div
-              class="absolute inset-0 bg-[linear-gradient(180deg,#1a1433e6_0%,#1a143366_38%,#1a143340_55%,#1a1433f2_100%)]"
-            ></div>
-            <div class="relative flex flex-col gap-3">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
-                >III · 01</span
-              >
-              <h3 class="font-display text-3xl font-normal md:text-4xl">
-                Trade &amp; Investment Disputes
-              </h3>
-              <p class="max-w-sm text-white/85">
-                Strategic representation in disputes from cross-border trade,
-                foreign investment and international commercial arrangements.
-              </p>
-            </div>
-            <div
-              class="relative flex items-end justify-between gap-4 border-t border-white/20 pt-5"
-            >
-              <div>
-                <div data-counter class="font-display text-3xl">6</div>
-                <div class="text-sm text-mist">Focus areas</div>
-              </div>
-              <span class="text-sm">Trade &amp; Investment</span>
-            </div>
-            <span
-              class="absolute right-6 top-6 grid h-11 w-11 place-items-center rounded-full bg-white/15 backdrop-blur transition group-hover:rotate-45 group-hover:bg-brand"
-              ><svg class="h-5 w-5" aria-hidden="true">
-                <use href="#arrow-ne" /></svg
-            ></span>
-          </a>
-          <a
-            href="#practice-detail"
-            class="group relative flex h-[30rem] w-[85vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl bg-ink p-8 text-white md:h-[35rem] md:w-[40rem] lg:w-[50rem]"
-          >
-            <img
-              src="assets/nairobi/skyline-sunset.jpg"
-              alt="Nairobi skyline in warm evening light"
-              loading="lazy"
-              class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
-            />
-            <div
-              class="absolute inset-0 bg-[linear-gradient(180deg,#1a1433e6_0%,#1a143366_38%,#1a143340_55%,#1a1433f2_100%)]"
-            ></div>
-            <div class="relative flex flex-col gap-3">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
-                >III · 02–03</span
-              >
-              <h3 class="font-display text-3xl font-normal md:text-4xl">
-                Trade Advisory &amp; Foreign Investment
-              </h3>
-              <p class="max-w-sm text-white/85">
-                Advice on trade compliance and on legal issues throughout the
-                investment lifecycle, from market entry to exit.
-              </p>
-            </div>
-            <div
-              class="relative flex items-end justify-between gap-4 border-t border-white/20 pt-5"
-            >
-              <div>
-                <div data-counter class="font-display text-3xl">10</div>
-                <div class="text-sm text-mist">Focus areas</div>
-              </div>
-              <span class="text-sm">Trade &amp; Investment</span>
-            </div>
-            <span
-              class="absolute right-6 top-6 grid h-11 w-11 place-items-center rounded-full bg-white/15 backdrop-blur transition group-hover:rotate-45 group-hover:bg-brand"
-              ><svg class="h-5 w-5" aria-hidden="true">
-                <use href="#arrow-ne" /></svg
-            ></span>
-          </a>
-        </div>
-        <div
-          class="container-site mt-2 flex items-center gap-5 text-sm text-stone"
-        >
-          <span data-track-hint>Scroll sideways to see every practice →</span
-          ><span
-            class="track-rail hidden h-0.5 flex-1 overflow-hidden rounded bg-line"
-            ><span
-              data-track-fill
-              class="block h-full origin-left scale-x-0 bg-kn"
-            ></span
-          ></span>
-        </div>
-      </section>
-
       <!-- ============================ HOW WE WORK ============================ -->
       <section class="bg-cream py-20 lg:py-32">
         <div
@@ -1824,8 +2282,9 @@
                   Strategise
                 </h3>
                 <p class="max-w-[25rem] text-stone">
-                  Your options, the right forum, any interim protection you need,
-                  and a candid view of likely costs and risks before you commit.
+                  Your options, the right forum, any interim protection you
+                  need, and a candid view of likely costs and risks before you
+                  commit.
                 </p>
               </div>
             </li>
@@ -1882,356 +2341,6 @@
               </div>
             </li>
           </ol>
-        </div>
-      </section>
-
-      <!-- ============================ PRACTICE PILLARS (CSS-only carousel) ============================ -->
-      <section class="bg-ink py-20 lg:py-32">
-        <div class="container-site">
-          <div
-            class="mx-auto mb-12 flex max-w-2xl flex-col items-center gap-5 text-center lg:mb-16"
-          >
-            <span class="badge">Our practice</span>
-            <h2 class="h2 !text-white">
-              Specialist expertise,<br />broader perspective.
-            </h2>
-            <p class="lead !text-mist">
-              Three connected practice areas, each built for complex matters
-              with significant commercial stakes.
-            </p>
-          </div>
-
-          <div data-rise data-deck class="group/voice">
-            <input
-              type="radio"
-              name="pillar"
-              id="voice-1"
-              class="peer/v1 sr-only"
-              checked
-              aria-label="Show practice I"
-            />
-            <input
-              type="radio"
-              name="pillar"
-              id="voice-2"
-              class="peer/v2 sr-only"
-              aria-label="Show practice II"
-            />
-            <input
-              type="radio"
-              name="pillar"
-              id="voice-3"
-              class="peer/v3 sr-only"
-              aria-label="Show practice III"
-            />
-
-            <div
-              class="hidden gap-5 peer-checked/v1:grid lg:grid-cols-[1.3fr_1fr]"
-              role="group"
-              aria-label="Practice 1 of 3"
-            >
-              <img
-                src="assets/nairobi/park-panorama-1600.jpg"
-                alt="Nairobi skyline beyond the green landscape of Nairobi National Park"
-                loading="lazy"
-                class="aspect-[4/3] w-full rounded-xl object-cover lg:aspect-auto lg:h-full"
-              />
-              <div
-                class="flex flex-col gap-8 rounded-xl border border-white/15 bg-white/10 p-8 backdrop-blur-lg lg:p-12"
-              >
-                <div>
-                  <p
-                    class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
-                  >
-                    I. Dispute Resolution
-                  </p>
-                  <p class="mt-2 text-mist">
-                    Commercial · Employment · Land &amp; property
-                  </p>
-                </div>
-                <span class="h-0.5 w-16 bg-kn"></span>
-                <p
-                  class="font-display text-2xl font-light leading-snug text-white lg:text-3xl"
-                >
-                  When disputes threaten your interests, we help you assess your
-                  position, choose the right forum and pursue a practical
-                  resolution.
-                </p>
-                <div class="mt-auto flex items-center justify-between">
-                  <span class="text-mist">I / III</span>
-                  <div class="flex gap-2">
-                    <label
-                      for="voice-3"
-                      class="grid h-12 w-12 cursor-pointer place-items-center rounded-full text-white ring-1 ring-inset ring-white/30 hover:bg-white/10"
-                      aria-label="Previous practice"
-                      ><svg class="h-5 w-5" aria-hidden="true">
-                        <use href="#arrow-l" /></svg
-                    ></label>
-                    <label
-                      for="voice-2"
-                      class="grid h-12 w-12 cursor-pointer place-items-center rounded-full bg-brand text-white hover:bg-brand-dark"
-                      aria-label="Next practice"
-                      ><svg class="h-5 w-5" aria-hidden="true">
-                        <use href="#arrow-r" /></svg
-                    ></label>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="hidden gap-5 peer-checked/v2:grid lg:grid-cols-[1.3fr_1fr]"
-              role="group"
-              aria-label="Practice 2 of 3"
-            >
-              <img
-                src="assets/nairobi/clock-tower-1600.jpg"
-                alt="Historic stone clock tower in Nairobi"
-                loading="lazy"
-                class="aspect-[4/3] w-full rounded-xl object-cover lg:aspect-auto lg:h-full"
-              />
-              <div
-                class="flex flex-col gap-8 rounded-xl border border-white/15 bg-white/10 p-8 backdrop-blur-lg lg:p-12"
-              >
-                <div>
-                  <p
-                    class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
-                  >
-                    II. Shipping &amp; Logistics
-                  </p>
-                  <p class="mt-2 text-mist">
-                    Admiralty · Cargo · Marine insurance
-                  </p>
-                </div>
-                <span class="h-0.5 w-16 bg-kn"></span>
-                <p
-                  class="font-display text-2xl font-light leading-snug text-white lg:text-3xl"
-                >
-                  Protecting interests across the maritime supply chain, for
-                  shipowners, charterers, cargo interests, insurers and
-                  logistics businesses.
-                </p>
-                <div class="mt-auto flex items-center justify-between">
-                  <span class="text-mist">II / III</span>
-                  <div class="flex gap-2">
-                    <label
-                      for="voice-1"
-                      class="grid h-12 w-12 cursor-pointer place-items-center rounded-full text-white ring-1 ring-inset ring-white/30 hover:bg-white/10"
-                      aria-label="Previous practice"
-                      ><svg class="h-5 w-5" aria-hidden="true">
-                        <use href="#arrow-l" /></svg
-                    ></label>
-                    <label
-                      for="voice-3"
-                      class="grid h-12 w-12 cursor-pointer place-items-center rounded-full bg-brand text-white hover:bg-brand-dark"
-                      aria-label="Next practice"
-                      ><svg class="h-5 w-5" aria-hidden="true">
-                        <use href="#arrow-r" /></svg
-                    ></label>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="hidden gap-5 peer-checked/v3:grid lg:grid-cols-[1.3fr_1fr]"
-              role="group"
-              aria-label="Practice 3 of 3"
-            >
-              <img
-                src="assets/nairobi/upper-hill-1600.jpg"
-                alt="Modern architecture in Upper Hill, Nairobi"
-                loading="lazy"
-                class="aspect-[4/3] w-full rounded-xl object-cover lg:aspect-auto lg:h-full"
-              />
-              <div
-                class="flex flex-col gap-8 rounded-xl border border-white/15 bg-white/10 p-8 backdrop-blur-lg lg:p-12"
-              >
-                <div>
-                  <p
-                    class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-light"
-                  >
-                    III. International Trade &amp; Investment
-                  </p>
-                  <p class="mt-2 text-mist">
-                    Disputes · Trade advisory · Foreign investment
-                  </p>
-                </div>
-                <span class="h-0.5 w-16 bg-kn"></span>
-                <p
-                  class="font-display text-2xl font-light leading-snug text-white lg:text-3xl"
-                >
-                  Managing cross-border risk and protecting investments:
-                  compliance with trade requirements and resolution of
-                  international commercial disputes.
-                </p>
-                <div class="mt-auto flex items-center justify-between">
-                  <span class="text-mist">III / III</span>
-                  <div class="flex gap-2">
-                    <label
-                      for="voice-2"
-                      class="grid h-12 w-12 cursor-pointer place-items-center rounded-full text-white ring-1 ring-inset ring-white/30 hover:bg-white/10"
-                      aria-label="Previous practice"
-                      ><svg class="h-5 w-5" aria-hidden="true">
-                        <use href="#arrow-l" /></svg
-                    ></label>
-                    <label
-                      for="voice-1"
-                      class="grid h-12 w-12 cursor-pointer place-items-center rounded-full bg-brand text-white hover:bg-brand-dark"
-                      aria-label="Next practice"
-                      ><svg class="h-5 w-5" aria-hidden="true">
-                        <use href="#arrow-r" /></svg
-                    ></label>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="mt-8 flex justify-center gap-2">
-              <label
-                for="voice-1"
-                class="h-2.5 w-2.5 cursor-pointer rounded-full bg-white/30 transition-all group-has-[#voice-1:checked]/voice:w-8 group-has-[#voice-1:checked]/voice:bg-brand"
-                aria-label="Show practice I"
-              ></label>
-              <label
-                for="voice-2"
-                class="h-2.5 w-2.5 cursor-pointer rounded-full bg-white/30 transition-all group-has-[#voice-2:checked]/voice:w-8 group-has-[#voice-2:checked]/voice:bg-brand"
-                aria-label="Show practice II"
-              ></label>
-              <label
-                for="voice-3"
-                class="h-2.5 w-2.5 cursor-pointer rounded-full bg-white/30 transition-all group-has-[#voice-3:checked]/voice:w-8 group-has-[#voice-3:checked]/voice:bg-brand"
-                aria-label="Show practice III"
-              ></label>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============================ NOTABLE CASELOAD ============================ -->
-      <section id="caseload" class="bg-white py-20 lg:py-32">
-        <div class="container-site">
-          <div
-            class="mb-12 flex flex-col justify-between gap-6 lg:mb-16 lg:flex-row lg:items-end"
-          >
-            <div class="flex max-w-2xl flex-col gap-5">
-              <span class="badge">Notable caseload</span>
-              <h2 class="h2">The work speaks first.</h2>
-            </div>
-            <p class="lead">
-              A selection of matters our founder has led: high-value,
-              cross-border and often decided on a single, decisive point.
-            </p>
-          </div>
-
-          <div
-            data-stagger
-            class="grid gap-px overflow-hidden rounded-xl border border-line bg-line md:grid-cols-2 lg:grid-cols-3"
-          >
-            <article class="flex flex-col gap-4 bg-white p-8">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
-                >Commercial · International contracts</span
-              >
-              <p class="font-display text-4xl font-light text-brand">
-                USD 4.65M
-              </p>
-              <h3 class="font-display text-xl text-ink">Claim dismissed</h3>
-              <p class="text-graphite">
-                A special damages claim over a multimodal mining equipment
-                transaction, dismissed on a preliminary point of law for two
-                leading East African logistics companies.
-              </p>
-            </article>
-            <article class="flex flex-col gap-4 bg-white p-8">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
-                >Land · Class action</span
-              >
-              <p class="font-display text-4xl font-light text-brand">
-                800+ acres
-              </p>
-              <h3 class="font-display text-xl text-ink">Title protected</h3>
-              <p class="text-graphite">
-                A corporate client’s registered interests successfully defended
-                against claims founded on ancestral domain, intergenerational
-                trust and historical injustice.
-              </p>
-            </article>
-            <article class="flex flex-col gap-4 bg-white p-8">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
-                >Admiralty · Salvage</span
-              >
-              <p class="font-display text-4xl font-light text-brand">
-                Salvage
-              </p>
-              <h3 class="font-display text-xl text-ink">
-                Indemnity claim struck out
-              </h3>
-              <p class="text-graphite">
-                A co-defendant’s indemnity claim in a multi-million-dollar
-                salvage dispute, struck out by applying principles of English
-                admiralty law.
-              </p>
-            </article>
-            <article class="flex flex-col gap-4 bg-white p-8">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
-                >Shipping · Cyber fraud</span
-              >
-              <p class="font-display text-4xl font-light text-brand">
-                Cargo
-              </p>
-              <h3 class="font-display text-xl text-ink">
-                Recovery, on an expedited route
-              </h3>
-              <p class="text-graphite">
-                Acted for three foreign chemicals companies to recover cargo
-                lost to cyber fraud, securing approval to proceed by case stated
-                and saving significant demurrage and port storage costs.
-              </p>
-            </article>
-            <article class="flex flex-col gap-4 bg-white p-8">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
-                >Land · Compulsory acquisition</span
-              >
-              <p class="font-display text-4xl font-light text-brand">
-                Highway land
-              </p>
-              <h3 class="font-display text-xl text-ink">
-                Road reserve claims challenged
-              </h3>
-              <p class="text-graphite">
-                Acted for high-profile clients against KeNHA and the National
-                Land Commission over Nairobi–Mombasa Highway properties,
-                successfully challenging road reserve claims with historical survey plans.
-              </p>
-            </article>
-            <article class="flex flex-col gap-4 bg-white p-8">
-              <span
-                class="text-xs font-semibold uppercase tracking-[0.2em] text-stone"
-                >Employment · Class action</span
-              >
-              <p class="font-display text-4xl font-light text-brand">
-                USD 338,000+
-              </p>
-              <h3 class="font-display text-xl text-ink">
-                Class action defended
-              </h3>
-              <p class="text-graphite">
-                Unfair termination claims against a packaging company, turning on
-                a labour outsourcing agreement and the ban on single-use
-                plastics.
-              </p>
-            </article>
-          </div>
-
-          <p class="mt-6 text-sm text-stone">
-            Matters handled by our founder. Client details are withheld for
-            confidentiality. Past results do not guarantee a similar outcome.
-          </p>
         </div>
       </section>
 
@@ -2445,673 +2554,6 @@
         </div>
       </section>
 
-      <!-- ============================ EXPERTISE IN DETAIL (native accordion) ============================ -->
-      <section id="practice-detail" class="bg-white py-20 lg:py-32">
-        <div class="container-site">
-          <div
-            class="mb-12 flex flex-col justify-between gap-8 lg:flex-row lg:items-end"
-          >
-            <div class="flex max-w-md flex-col gap-5">
-              <span class="badge">Expertise in detail</span>
-              <h2 class="h2">Where we can help.</h2>
-            </div>
-            <dl class="flex gap-12">
-              <div>
-                <dd
-                  data-counter
-                  class="font-display text-5xl font-light text-brand"
-                >
-                  3
-                </dd>
-                <dt class="text-stone">Practice areas</dt>
-              </div>
-              <div>
-                <dd
-                  data-counter
-                  class="font-display text-5xl font-light text-brand"
-                >
-                  50
-                </dd>
-                <dt class="text-stone">Focus areas</dt>
-              </div>
-            </dl>
-          </div>
-
-          <div data-stagger class="flex flex-col gap-3">
-            <details
-              name="case"
-              class="group overflow-hidden rounded-xl border border-line bg-cream"
-              open
-            >
-              <summary
-                class="flex cursor-pointer list-none items-center gap-4 px-6 py-5 [&::-webkit-details-marker]:hidden"
-              >
-                <span
-                  class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand text-white transition group-open:rotate-90"
-                  ><svg class="h-4 w-4" aria-hidden="true">
-                    <use href="#arrow-r" /></svg
-                ></span>
-                <span class="flex-1 font-display text-xl font-medium text-ink"
-                  >Commercial Litigation &amp; Arbitration</span
-                >
-                <span
-                  class="text-sm font-semibold uppercase tracking-[0.15em] text-brand group-open:hidden"
-                  >9 areas</span
-                >
-              </summary>
-              <div class="grid gap-6 px-6 pb-6 lg:grid-cols-2">
-                <div class="relative">
-                  <img
-                    src="assets/nairobi/upper-hill-1600.jpg"
-                    alt="Modern architecture in Upper Hill, Nairobi"
-                    loading="lazy"
-                    class="aspect-[16/10] w-full rounded-lg object-cover"
-                  />
-                  <div
-                    class="absolute inset-x-4 top-4 flex justify-between text-sm"
-                  >
-                    <span
-                      class="rounded-full bg-white/90 px-3 py-1 font-medium text-brand"
-                      >I. Dispute Resolution</span
-                    ><span class="rounded-full bg-ink/80 px-3 py-1 text-white"
-                      >01 / 05</span
-                    >
-                  </div>
-                </div>
-                <div class="flex flex-col justify-between gap-8">
-                  <div class="flex flex-col gap-4">
-                    <p
-                      class="font-display text-3xl font-light leading-tight text-brand md:text-4xl"
-                    >
-                      Protecting commercial interests. Resolving complex
-                      disputes.
-                    </p>
-                    <p class="text-graphite">
-                      Disputes arising from contracts, transactions, corporate
-                      arrangements and financial obligations.
-                    </p>
-                    <ul class="flex flex-wrap gap-2 text-sm">
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Commercial and contractual disputes
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Domestic and international arbitration
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Shareholder and corporate governance
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Banking and financial disputes
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Insolvency and debt recovery
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Construction and infrastructure
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Insurance and indemnity
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Enforcement and challenges to arbitral awards
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Foreign judgments
-                      </li>
-                    </ul>
-                  </div>
-                  <div
-                    class="flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6"
-                  >
-                    <div class="flex items-center gap-3">
-                      <img
-                        src="assets/kevin-kinuthia.jpg"
-                        alt="Kevin Kinuthia"
-                        loading="lazy"
-                        class="h-12 w-12 rounded-full bg-peach object-cover object-top"
-                      />
-                      <div>
-                        <p class="text-ink">
-                          <span class="text-stone">Led by</span> Kevin Kinuthia
-                        </p>
-                        <p class="text-sm text-stone">Founder</p>
-                      </div>
-                    </div>
-                    <a href="#contact" class="btn btn-line"
-                      >Discuss a matter<span class="btn-arrow"
-                        ><svg class="h-5 w-5" aria-hidden="true">
-                          <use href="#arrow-ne" /></svg></span
-                    ></a>
-                  </div>
-                </div>
-              </div>
-            </details>
-
-            <details
-              name="case"
-              class="group overflow-hidden rounded-xl border border-line bg-cream"
-            >
-              <summary
-                class="flex cursor-pointer list-none items-center gap-4 px-6 py-5 [&::-webkit-details-marker]:hidden"
-              >
-                <span
-                  class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand text-white transition group-open:rotate-90"
-                  ><svg class="h-4 w-4" aria-hidden="true">
-                    <use href="#arrow-r" /></svg
-                ></span>
-                <span class="flex-1 font-display text-xl font-medium text-ink"
-                  >Employment &amp; Labour Disputes</span
-                >
-                <span
-                  class="text-sm font-semibold uppercase tracking-[0.15em] text-brand group-open:hidden"
-                  >8 areas</span
-                >
-              </summary>
-              <div class="grid gap-6 px-6 pb-6 lg:grid-cols-2">
-                <div class="relative">
-                  <img
-                    src="assets/nairobi/giraffe-herd-1600.jpg"
-                    alt="Three giraffes in Nairobi National Park against the city skyline"
-                    loading="lazy"
-                    class="aspect-[16/10] w-full rounded-lg object-cover"
-                  />
-                  <div
-                    class="absolute inset-x-4 top-4 flex justify-between text-sm"
-                  >
-                    <span
-                      class="rounded-full bg-white/90 px-3 py-1 font-medium text-brand"
-                      >I. Dispute Resolution</span
-                    ><span class="rounded-full bg-ink/80 px-3 py-1 text-white"
-                      >02 / 05</span
-                    >
-                  </div>
-                </div>
-                <div class="flex flex-col justify-between gap-8">
-                  <div class="flex flex-col gap-4">
-                    <p
-                      class="font-display text-3xl font-light leading-tight text-brand md:text-4xl"
-                    >
-                      Navigating workplace conflict with clarity and judgment.
-                    </p>
-                    <p class="text-graphite">
-                      For employers, executives, professionals and employees,
-                      balancing legal rights with commercial and reputational
-                      considerations.
-                    </p>
-                    <ul class="flex flex-wrap gap-2 text-sm">
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Unfair termination
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Constructive dismissal
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Discrimination and harassment
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Mutual separation
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Redundancy and restructuring
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Disciplinary proceedings
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Constitutional employment claims
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Outsourcing and independent contractors
-                      </li>
-                    </ul>
-                  </div>
-                  <div
-                    class="flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6"
-                  >
-                    <div class="flex items-center gap-3">
-                      <img
-                        src="assets/kevin-kinuthia.jpg"
-                        alt="Kevin Kinuthia"
-                        loading="lazy"
-                        class="h-12 w-12 rounded-full bg-peach object-cover object-top"
-                      />
-                      <div>
-                        <p class="text-ink">
-                          <span class="text-stone">Led by</span> Kevin Kinuthia
-                        </p>
-                        <p class="text-sm text-stone">Founder</p>
-                      </div>
-                    </div>
-                    <a href="#contact" class="btn btn-line"
-                      >Discuss a matter<span class="btn-arrow"
-                        ><svg class="h-5 w-5" aria-hidden="true">
-                          <use href="#arrow-ne" /></svg></span
-                    ></a>
-                  </div>
-                </div>
-              </div>
-            </details>
-
-            <details
-              name="case"
-              class="group overflow-hidden rounded-xl border border-line bg-cream"
-            >
-              <summary
-                class="flex cursor-pointer list-none items-center gap-4 px-6 py-5 [&::-webkit-details-marker]:hidden"
-              >
-                <span
-                  class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand text-white transition group-open:rotate-90"
-                  ><svg class="h-4 w-4" aria-hidden="true">
-                    <use href="#arrow-r" /></svg
-                ></span>
-                <span class="flex-1 font-display text-xl font-medium text-ink"
-                  >Land, Property &amp; Real Estate</span
-                >
-                <span
-                  class="text-sm font-semibold uppercase tracking-[0.15em] text-brand group-open:hidden"
-                  >8 areas</span
-                >
-              </summary>
-              <div class="grid gap-6 px-6 pb-6 lg:grid-cols-2">
-                <div class="relative">
-                  <img
-                    src="assets/nairobi/park-panorama-1600.jpg"
-                    alt="Nairobi skyline beyond the green landscape of Nairobi National Park"
-                    loading="lazy"
-                    class="aspect-[16/10] w-full rounded-lg object-cover"
-                  />
-                  <div
-                    class="absolute inset-x-4 top-4 flex justify-between text-sm"
-                  >
-                    <span
-                      class="rounded-full bg-white/90 px-3 py-1 font-medium text-brand"
-                      >I. Dispute Resolution</span
-                    ><span class="rounded-full bg-ink/80 px-3 py-1 text-white"
-                      >03 / 05</span
-                    >
-                  </div>
-                </div>
-                <div class="flex flex-col justify-between gap-8">
-                  <div class="flex flex-col gap-4">
-                    <p
-                      class="font-display text-3xl font-light leading-tight text-brand md:text-4xl"
-                    >
-                      Protecting property rights. Resolving competing interests.
-                    </p>
-                    <p class="text-graphite">
-                      For individuals, businesses, investors and institutions in
-                      disputes with significant financial interests.
-                    </p>
-                    <ul class="flex flex-wrap gap-2 text-sm">
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Ownership and title
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Boundary and possession
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Trusts and beneficial ownership
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Compulsory acquisition and compensation
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Commercial landlord and tenant
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Property development
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Mortgage enforcement
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Property fraud
-                      </li>
-                    </ul>
-                  </div>
-                  <div
-                    class="flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6"
-                  >
-                    <div class="flex items-center gap-3">
-                      <img
-                        src="assets/kevin-kinuthia.jpg"
-                        alt="Kevin Kinuthia"
-                        loading="lazy"
-                        class="h-12 w-12 rounded-full bg-peach object-cover object-top"
-                      />
-                      <div>
-                        <p class="text-ink">
-                          <span class="text-stone">Led by</span> Kevin Kinuthia
-                        </p>
-                        <p class="text-sm text-stone">Founder</p>
-                      </div>
-                    </div>
-                    <a href="#contact" class="btn btn-line"
-                      >Discuss a matter<span class="btn-arrow"
-                        ><svg class="h-5 w-5" aria-hidden="true">
-                          <use href="#arrow-ne" /></svg></span
-                    ></a>
-                  </div>
-                </div>
-              </div>
-            </details>
-
-            <details
-              name="case"
-              class="group overflow-hidden rounded-xl border border-line bg-cream"
-            >
-              <summary
-                class="flex cursor-pointer list-none items-center gap-4 px-6 py-5 [&::-webkit-details-marker]:hidden"
-              >
-                <span
-                  class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand text-white transition group-open:rotate-90"
-                  ><svg class="h-4 w-4" aria-hidden="true">
-                    <use href="#arrow-r" /></svg
-                ></span>
-                <span class="flex-1 font-display text-xl font-medium text-ink"
-                  >Shipping &amp; Logistics</span
-                >
-                <span
-                  class="text-sm font-semibold uppercase tracking-[0.15em] text-brand group-open:hidden"
-                  >9 areas</span
-                >
-              </summary>
-              <div class="grid gap-6 px-6 pb-6 lg:grid-cols-2">
-                <div class="relative">
-                  <img
-                    src="assets/nairobi/westlands-palms-1600.jpg"
-                    alt="Westlands skyline with a palm tree and the expressway"
-                    loading="lazy"
-                    class="aspect-[16/10] w-full rounded-lg object-cover"
-                  />
-                  <div
-                    class="absolute inset-x-4 top-4 flex justify-between text-sm"
-                  >
-                    <span
-                      class="rounded-full bg-white/90 px-3 py-1 font-medium text-brand"
-                      >II. Shipping &amp; Logistics</span
-                    ><span class="rounded-full bg-ink/80 px-3 py-1 text-white"
-                      >04 / 05</span
-                    >
-                  </div>
-                </div>
-                <div class="flex flex-col justify-between gap-8">
-                  <div class="flex flex-col gap-4">
-                    <p
-                      class="font-display text-3xl font-light leading-tight text-brand md:text-4xl"
-                    >
-                      Protecting interests across the maritime supply chain.
-                    </p>
-                    <p class="text-graphite">
-                      We advise and represent shipowners, charterers, cargo
-                      interests, insurers and logistics businesses, including
-                      matters under Kenyan admiralty law and international
-                      maritime principles.
-                    </p>
-                    <ul class="flex flex-wrap gap-2 text-sm">
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Admiralty litigation
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Vessel arrest and release
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Charterparty and ship management
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Cargo loss and damage
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Marine insurance and subrogation
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Maritime liens and ship mortgages
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Salvage and collision
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Port operations and multimodal transport
-                      </li>
-                      <li
-                        class="rounded-full bg-white px-3 py-1.5 ring-1 ring-line"
-                      >
-                        Maritime arbitration
-                      </li>
-                    </ul>
-                  </div>
-                  <div
-                    class="flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6"
-                  >
-                    <div class="flex items-center gap-3">
-                      <img
-                        src="assets/kevin-kinuthia.jpg"
-                        alt="Kevin Kinuthia"
-                        loading="lazy"
-                        class="h-12 w-12 rounded-full bg-peach object-cover object-top"
-                      />
-                      <div>
-                        <p class="text-ink">
-                          <span class="text-stone">Led by</span> Kevin Kinuthia
-                        </p>
-                        <p class="text-sm text-stone">Founder</p>
-                      </div>
-                    </div>
-                    <a href="#contact" class="btn btn-line"
-                      >Discuss a matter<span class="btn-arrow"
-                        ><svg class="h-5 w-5" aria-hidden="true">
-                          <use href="#arrow-ne" /></svg></span
-                    ></a>
-                  </div>
-                </div>
-              </div>
-            </details>
-
-            <details
-              name="case"
-              class="group overflow-hidden rounded-xl border border-line bg-cream"
-            >
-              <summary
-                class="flex cursor-pointer list-none items-center gap-4 px-6 py-5 [&::-webkit-details-marker]:hidden"
-              >
-                <span
-                  class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand text-white transition group-open:rotate-90"
-                  ><svg class="h-4 w-4" aria-hidden="true">
-                    <use href="#arrow-r" /></svg
-                ></span>
-                <span class="flex-1 font-display text-xl font-medium text-ink"
-                  >International Trade &amp; Investment</span
-                >
-                <span
-                  class="text-sm font-semibold uppercase tracking-[0.15em] text-brand group-open:hidden"
-                  >16 areas</span
-                >
-              </summary>
-              <div class="grid gap-6 px-6 pb-6 lg:grid-cols-2">
-                <div class="relative">
-                  <img
-                    src="assets/nairobi/skyline-sunset.jpg"
-                    alt="Nairobi skyline in warm evening light"
-                    loading="lazy"
-                    class="aspect-[16/10] w-full rounded-lg object-cover"
-                  />
-                  <div
-                    class="absolute inset-x-4 top-4 flex justify-between text-sm"
-                  >
-                    <span
-                      class="rounded-full bg-white/90 px-3 py-1 font-medium text-brand"
-                      >III. Trade &amp; Investment</span
-                    ><span class="rounded-full bg-ink/80 px-3 py-1 text-white"
-                      >05 / 05</span
-                    >
-                  </div>
-                </div>
-                <div class="flex flex-col justify-between gap-8">
-                  <div class="flex flex-col gap-4">
-                    <p
-                      class="font-display text-3xl font-light leading-tight text-brand md:text-4xl"
-                    >
-                      Managing cross-border risk. Protecting investments.
-                    </p>
-                    <p class="text-graphite">
-                      We help businesses and investors manage cross-border legal
-                      risks, protect investments, comply with trade requirements
-                      and resolve international commercial disputes. The
-                      practice is grounded in international economic law, which
-                      our founder has taught, written on and shaped at policy
-                      level.
-                    </p>
-                    <div class="grid gap-4 text-sm sm:grid-cols-3">
-                      <div>
-                        <p class="mb-2 font-semibold text-ink">
-                          Trade &amp; Investment Disputes
-                        </p>
-                        <ul class="space-y-1.5 text-graphite">
-                          <li>Cross-border commercial claims</li>
-                          <li>International sale of goods</li>
-                          <li>International arbitration</li>
-                          <li>Investor-State disputes</li>
-                          <li>Trade-related regulatory disputes</li>
-                          <li>Investment protection instruments</li>
-                        </ul>
-                      </div>
-                      <div>
-                        <p class="mb-2 font-semibold text-ink">
-                          International Trade Advisory
-                        </p>
-                        <ul class="space-y-1.5 text-graphite">
-                          <li>Customs and trade compliance</li>
-                          <li>Trade remedies</li>
-                          <li>Dispute prevention</li>
-                        </ul>
-                      </div>
-                      <div>
-                        <p class="mb-2 font-semibold text-ink">
-                          Foreign Investment &amp; Protection
-                        </p>
-                        <ul class="space-y-1.5 text-graphite">
-                          <li>Market entry and structuring</li>
-                          <li>Investment protection and risk</li>
-                          <li>Investment treaty considerations</li>
-                          <li>Regulatory compliance</li>
-                          <li>Government-investor arrangements</li>
-                          <li>Dispute avoidance</li>
-                          <li>Exit arrangements</li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    class="flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6"
-                  >
-                    <div class="flex items-center gap-3">
-                      <img
-                        src="assets/kevin-kinuthia.jpg"
-                        alt="Kevin Kinuthia"
-                        loading="lazy"
-                        class="h-12 w-12 rounded-full bg-peach object-cover object-top"
-                      />
-                      <div>
-                        <p class="text-ink">
-                          <span class="text-stone">Led by</span> Kevin Kinuthia
-                        </p>
-                        <p class="text-sm text-stone">Founder</p>
-                      </div>
-                    </div>
-                    <a href="#contact" class="btn btn-line"
-                      >Discuss a matter<span class="btn-arrow"
-                        ><svg class="h-5 w-5" aria-hidden="true">
-                          <use href="#arrow-ne" /></svg></span
-                    ></a>
-                  </div>
-                </div>
-              </div>
-            </details>
-          </div>
-
-          <div
-            data-rise
-            class="mt-10 flex flex-col justify-between gap-6 border-t border-line pt-8 md:flex-row md:items-center"
-          >
-            <p class="max-w-lg text-sm text-stone">
-              Every matter turns on its own facts. Speak to us in confidence
-              about your situation and your options.
-            </p>
-            <a href="#contact" class="btn"
-              >Let’s talk<span class="btn-arrow"
-                ><svg class="h-5 w-5" aria-hidden="true">
-                  <use href="#arrow-ne" /></svg></span
-            ></a>
-          </div>
-        </div>
-      </section>
-
       <!-- ============================ FOUNDER ============================ -->
       <section id="founder" class="bg-cream py-20 lg:py-32">
         <div class="container-site">
@@ -3176,20 +2618,20 @@
                   Kevin is an Advocate of the High Court of Kenya with over a
                   decade of experience across commercial litigation and
                   arbitration, admiralty and maritime law, employment and labour
-                  disputes, land and property litigation, and international trade
-                  and investment law.
+                  disputes, land and property litigation, and international
+                  trade and investment law.
                 </p>
                 <p>
                   His practice centres on complex commercial disputes with
                   substantial financial interests and cross-border dimensions.
-                  When you instruct KN Lex, he is the counsel who reads the file,
-                  shapes the strategy and stands up in the hearing.
+                  When you instruct KN Lex, he is the counsel who reads the
+                  file, shapes the strategy and stands up in the hearing.
                 </p>
                 <p>
                   He has taught International Economic Law as Adjunct Faculty at
                   Mount Kenya University, and served on the Visa Mobility and
-                  Trade Facilitation Committee of the Bridge Africa Initiative, a
-                  pan-African think tank working with Mohammed VI Polytechnic
+                  Trade Facilitation Committee of the Bridge Africa Initiative,
+                  a pan-African think tank working with Mohammed VI Polytechnic
                   University (UM6P) in Morocco.
                 </p>
               </div>
@@ -3881,13 +3323,17 @@
         <div class="flex flex-col gap-3">
           <h4 class="font-display text-lg text-white">Expertise</h4>
           <span class="mb-2 h-0.5 w-10 bg-brand"></span>
-          <a href="#practice-detail" class="w-fit transition hover:text-white"
+          <a
+            href="#dispute-resolution"
+            class="w-fit transition hover:text-white"
             >Dispute Resolution</a
           >
-          <a href="#practice-detail" class="w-fit transition hover:text-white"
+          <a
+            href="#shipping-logistics"
+            class="w-fit transition hover:text-white"
             >Shipping &amp; Logistics</a
           >
-          <a href="#practice-detail" class="w-fit transition hover:text-white"
+          <a href="#trade-investment" class="w-fit transition hover:text-white"
             >International Trade &amp; Investment</a
           >
         </div>
@@ -4004,6 +3450,36 @@
             back.classList.add("is-back");
             icon.after(back);
           }
+        });
+
+        function openPractice(hash) {
+          var target = document.getElementById((hash || "").slice(1));
+          if (!target || !target.closest("#practice-detail")) return;
+          var disclosures = [];
+          for (var node = target; node; node = node.parentElement) {
+            if (node.matches("details")) disclosures.unshift(node);
+          }
+          disclosures.forEach(function (disclosure) {
+            disclosure.open = true;
+          });
+        }
+        document.addEventListener(
+          "click",
+          function (event) {
+            var link = event.target.closest('a[href^="#"]');
+            if (link) openPractice(link.getAttribute("href"));
+          },
+          true,
+        );
+        window.addEventListener("hashchange", function () {
+          openPractice(location.hash);
+        });
+        openPractice(location.hash);
+        $$("#practice-detail details").forEach(function (disclosure) {
+          disclosure.addEventListener("toggle", function () {
+            if (window.__knMotion && window.ScrollTrigger)
+              window.ScrollTrigger.refresh();
+          });
         });
 
         /* Close the mobile menu after picking a link */
@@ -4615,6 +4091,7 @@
           /* ---- Accordions: animated open/close with exclusive groups ---- */
           var groups = {};
           $$("details[name]").forEach(function (d) {
+            if (d.closest("#practice-detail")) return;
             var n = d.getAttribute("name");
             d.removeAttribute("name");
             d.dataset.group = n;
